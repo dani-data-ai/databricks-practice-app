@@ -1,0 +1,604 @@
+{
+  "scenario_questions_updated_july_2025": [
+    {
+      "id": 1,
+      "scenario": "A data engineering team needs to process 10TB of daily JSON logs from multiple applications using the Databricks Data Intelligence Platform. The logs arrive throughout the day with varying schemas and some files may arrive hours after the fact.",
+      "question": "What combination of Data Intelligence Platform components should they use for this scenario?",
+      "correct_answer": "Auto Loader with schema evolution enabled, Lakeflow Declarative Pipelines with expectations for data quality, and Delta Lake for ACID compliance and time travel capabilities.",
+      "distractors": [
+        "Databricks SQL warehouses with manual file uploads and CSV processing for structured analytics",
+        "All-purpose clusters with scheduled notebooks reading from cloud storage using spark.read.json()",
+        "Structured Streaming with fixed schema enforcement and immediate processing requirements",
+        "Unity Catalog external tables with manual schema management and batch processing workflows"
+      ]
+    },
+    {
+      "id": 2,
+      "scenario": "A financial services company needs to implement row-level security on the Data Intelligence Platform where users can only see transactions from their assigned regions, and PII fields must be masked for non-admin users.",
+      "question": "How should they configure Unity Catalog to meet these requirements?",
+      "correct_answer": "Create row filters using is_account_group_member() for regional access and column masks with hash() function for PII masking based on user roles.",
+      "distractors": [
+        "Use separate catalogs per region with cross-workspace data sharing and manual user provisioning",
+        "Implement view-based security with hardcoded user lists and stored procedure access controls",
+        "Create region-specific schemas with table-level permissions and application-level data filtering",
+        "Use workspace access controls with cluster policies and notebook-based permission enforcement"
+      ]
+    },
+    {
+      "id": 3,
+      "scenario": "A retail company runs nightly ETL jobs on the Data Intelligence Platform that occasionally fail due to data quality issues. They need the pipeline to continue processing good records while isolating bad ones for manual review.",
+      "question": "What Lakeflow Declarative Pipeline configuration should they implement?",
+      "correct_answer": "Use expectations with 'DROP ROW' violation mode to remove invalid records while continuing pipeline execution, and create a quarantine table for dropped records.",
+      "distractors": [
+        "Use expectations with 'FAIL UPDATE' mode and implement manual restart procedures for data quality issues",
+        "Use 'WARN' mode for all expectations and rely on downstream systems to handle data quality validation",
+        "Implement custom Python UDFs for data validation with try-catch blocks and error logging mechanisms",
+        "Use schema evolution with rescue data columns to capture all malformed records without validation"
+      ]
+    },
+    {
+      "id": 4,
+      "scenario": "A startup with limited budget needs to run development, staging, and production workloads efficiently on the Data Intelligence Platform while minimizing costs.",
+      "question": "What cluster configuration strategy should they adopt?",
+      "correct_answer": "Use job clusters for production workloads, enable auto-termination for development clusters, leverage spot instances where appropriate, and use serverless SQL for analytics.",
+      "distractors": [
+        "Use all-purpose clusters for all environments with maximum auto-scaling to handle variable workloads",
+        "Deploy dedicated high-memory clusters for each environment with reserved instance pricing for cost predictability",
+        "Use serverless compute exclusively across all environments with premium performance tiers for production",
+        "Implement single large cluster shared across all environments with workspace isolation and resource quotas"
+      ]
+    },
+    {
+      "id": 5,
+      "scenario": "A data team notices their streaming pipeline on the Data Intelligence Platform is experiencing increasing lag during peak hours, with watermark delays growing beyond acceptable thresholds.",
+      "question": "What optimization strategies should they implement?",
+      "correct_answer": "Optimize trigger intervals, increase cluster size during peak hours, use liquid clustering for better data organization, and review watermark configuration.",
+      "distractors": [
+        "Switch from streaming to batch processing with hourly micro-batches and manual trigger scheduling",
+        "Implement data sampling to reduce volume and use approximate aggregations for real-time metrics",
+        "Move to all-purpose clusters with manual scaling and disable auto-optimization for consistent performance",
+        "Use multiple smaller pipelines with data partitioning and cross-pipeline dependency management"
+      ]
+    },
+    {
+      "id": 6,
+      "scenario": "A healthcare organization needs to ensure HIPAA compliance while enabling data scientists to analyze patient data for research purposes using the Data Intelligence Platform.",
+      "question": "What Unity Catalog features should they configure?",
+      "correct_answer": "Implement column masks for PII de-identification, use audit logging for access tracking, configure fine-grained permissions, and enable data lineage for compliance reporting.",
+      "distractors": [
+        "Use separate workspaces for each department with manual data copying and individual access management",
+        "Implement application-level encryption with custom key management and database-level access controls",
+        "Use workspace isolation with VPN access and manual approval workflows for all data requests",
+        "Configure cluster-level security with network isolation and endpoint protection for data access"
+      ]
+    },
+    {
+      "id": 7,
+      "scenario": "A manufacturing company receives sensor data from IoT devices every second on the Data Intelligence Platform, but only needs to analyze hourly aggregations while maintaining the ability to drill down to raw events.",
+      "question": "What architecture pattern should they implement?",
+      "correct_answer": "Use medallion architecture with Bronze (raw events), Silver (cleaned hourly aggregations), and Gold (business metrics) layers using Lakeflow Declarative Pipelines.",
+      "distractors": [
+        "Store all raw data in external storage and use Databricks SQL for on-demand aggregation queries",
+        "Use real-time streaming with in-memory aggregations and periodic snapshots to persistent storage",
+        "Implement time-series database with automatic downsampling and multi-resolution data storage",
+        "Use separate databases for real-time and historical data with custom synchronization mechanisms"
+      ]
+    },
+    {
+      "id": 8,
+      "scenario": "A global e-commerce company needs to share sales data with regional partners while maintaining control over what data each partner can access using the Data Intelligence Platform.",
+      "question": "How should they implement secure data sharing?",
+      "correct_answer": "Use Delta Sharing to create shares with specific tables, create recipients for each partner, and configure appropriate permissions for external access.",
+      "distractors": [
+        "Export data to partner-specific cloud storage accounts with manual access key management",
+        "Use API-based data access with custom authentication and rate limiting for each partner",
+        "Implement cross-workspace replication with partner-managed Databricks accounts and sync processes",
+        "Use external data connectors with partner databases and bidirectional synchronization mechanisms"
+      ]
+    },
+    {
+      "id": 9,
+      "scenario": "A data engineering team wants to implement CI/CD for their data pipelines on the Data Intelligence Platform, ensuring code quality and automated testing before production deployment.",
+      "question": "What Databricks tooling should they use?",
+      "correct_answer": "Use Databricks Asset Bundles with Git integration, implement automated testing with pytest, and configure environment-specific deployments with validation.",
+      "distractors": [
+        "Use notebook versioning with manual deployment and workspace-level approval workflows",
+        "Implement custom scripts with REST API calls and manual cluster management for each environment",
+        "Use external orchestration tools with webhook-based deployment and manual validation steps",
+        "Configure workspace templates with automated copying and manual testing procedures"
+      ]
+    },
+    {
+      "id": 10,
+      "scenario": "A media company processes video metadata files that vary significantly in size (KB to GB) and arrive unpredictably throughout the day on the Data Intelligence Platform.",
+      "question": "How should they configure Auto Loader for optimal performance?",
+      "correct_answer": "Use file notification mode for faster detection, configure maxFilesPerTrigger and maxBytesPerTrigger to handle size variance, and enable schema evolution.",
+      "distractors": [
+        "Use directory listing mode with frequent scanning intervals and parallel processing for large files",
+        "Configure separate Auto Loader streams for different file size categories with custom routing logic",
+        "Use batch processing with scheduled jobs and manual file size validation before processing",
+        "Implement custom file processing with size-based cluster scaling and priority queue management"
+      ]
+    },
+    {
+      "id": 11,
+      "scenario": "A financial institution runs critical daily reports on the Data Intelligence Platform that must complete by 6 AM. Recent jobs have been failing due to cluster startup delays and resource contention.",
+      "question": "What reliability improvements should they implement?",
+      "correct_answer": "Use cluster pools for faster startup, implement job retry policies, configure job dependencies properly, and set up monitoring with alerts.",
+      "distractors": [
+        "Switch to all-purpose clusters with permanent runtime and manual job triggering for reliability",
+        "Use serverless compute exclusively with automatic scaling and premium support tiers",
+        "Implement multiple redundant jobs with manual failover and duplicate data processing",
+        "Use external orchestration with backup cluster management and custom retry logic"
+      ]
+    },
+    {
+      "id": 12,
+      "scenario": "A research organization needs to process genomic data files (each 50-100GB) with complex transformations while managing costs effectively on the Data Intelligence Platform.",
+      "question": "What cluster and processing strategy should they use?",
+      "correct_answer": "Use high-memory job clusters with spot instances, implement data partitioning strategies, enable Delta Cache, and optimize file sizes through OPTIMIZE operations.",
+      "distractors": [
+        "Use all-purpose clusters with maximum memory and dedicated instances for consistent performance",
+        "Implement distributed processing across multiple small clusters with manual data distribution",
+        "Use serverless compute with automatic scaling and premium storage for large file handling",
+        "Configure GPU clusters with specialized genomics libraries and custom processing frameworks"
+      ]
+    },
+    {
+      "id": 13,
+      "scenario": "A logistics company needs to track shipment status changes in real-time on the Data Intelligence Platform, implementing slowly changing dimensions (SCD Type 2) to maintain history.",
+      "question": "How should they implement this using Lakeflow Declarative Pipelines?",
+      "correct_answer": "Use APPLY CHANGES INTO with sequence columns for change tracking, implement proper SCD Type 2 logic, and configure streaming for real-time updates.",
+      "distractors": [
+        "Use MERGE INTO operations with manual timestamp management and batch processing for change tracking",
+        "Implement separate historical tables with custom versioning logic and manual data synchronization",
+        "Use streaming aggregations with windowing functions and time-based partitioning for status tracking",
+        "Configure external change data capture with custom processing and manual SCD implementation"
+      ]
+    },
+    {
+      "id": 14,
+      "scenario": "A marketing team wants to analyze customer behavior data on the Data Intelligence Platform, but the data engineers are concerned about exposing sensitive information during ad-hoc analysis.",
+      "question": "How should they balance analytical flexibility with data protection?",
+      "correct_answer": "Create analytics-ready Gold tables with pre-aggregated data, implement column masking for sensitive fields, and use views with appropriate access controls.",
+      "distractors": [
+        "Provide direct access to Bronze tables with user training on data sensitivity and manual oversight",
+        "Create static reports with predefined queries and manual approval processes for new analysis requests",
+        "Use separate anonymized datasets with complete data transformation and custom analysis workflows",
+        "Implement role-based cluster access with monitoring and manual review of all query activities"
+      ]
+    },
+    {
+      "id": 15,
+      "scenario": "A telecommunications company receives call detail records (CDRs) from multiple sources with different schemas and quality levels throughout the day on the Data Intelligence Platform.",
+      "question": "What data pipeline architecture should they implement?",
+      "correct_answer": "Use Auto Loader with schema evolution and rescue data columns, implement Lakeflow Declarative Pipelines with data quality expectations, and create source-specific processing logic.",
+      "distractors": [
+        "Use separate pipelines for each source with manual schema management and custom validation rules",
+        "Implement batch processing with schema enforcement and rejection of non-conforming records",
+        "Use external ETL tools with data standardization and manual quality checks before ingestion",
+        "Configure real-time streaming with immediate processing and automatic error handling mechanisms"
+      ]
+    },
+    {
+      "id": 16,
+      "scenario": "A government agency needs to process citizen data while ensuring audit trails for all access and modifications for compliance purposes using the Data Intelligence Platform.",
+      "question": "What Unity Catalog configuration should they implement?",
+      "correct_answer": "Enable audit logging for all access patterns, implement data lineage tracking, configure fine-grained permissions with principle of least privilege, and set up compliance reporting.",
+      "distractors": [
+        "Use workspace-level logging with manual audit trail compilation and periodic compliance reviews",
+        "Implement application-level logging with custom audit mechanisms and manual compliance validation",
+        "Configure cluster-level monitoring with access tracking and manual reporting for compliance audits",
+        "Use external compliance tools with custom integration and manual data governance processes"
+      ]
+    },
+    {
+      "id": 17,
+      "scenario": "A social media company processes user engagement events (millions per hour) and needs to provide both real-time dashboards and historical trend analysis on the Data Intelligence Platform.",
+      "question": "What streaming and storage strategy should they use?",
+      "correct_answer": "Implement streaming aggregations with appropriate watermarking, use Delta tables for both real-time and batch access, and create materialized views for common queries.",
+      "distractors": [
+        "Use separate streaming and batch systems with manual data synchronization and duplicate storage",
+        "Implement in-memory processing with periodic snapshots and external systems for historical analysis",
+        "Use external streaming platforms with custom integration and separate analytical databases",
+        "Configure multiple specialized clusters with data replication and custom aggregation logic"
+      ]
+    },
+    {
+      "id": 18,
+      "scenario": "A startup's data volume has grown 10x in six months on the Data Intelligence Platform, causing their existing ETL jobs to exceed SLA windows and budget constraints.",
+      "question": "What optimization strategy should they prioritize?",
+      "correct_answer": "Implement incremental processing patterns, optimize cluster sizing and auto-scaling, use liquid clustering for better performance, and consider data lifecycle management.",
+      "distractors": [
+        "Migrate to premium compute tiers with dedicated support and maximum performance optimization",
+        "Implement data sampling and approximation algorithms to reduce processing volume and costs",
+        "Use external data processing services with API-based integration and pay-per-use pricing",
+        "Configure multiple parallel pipelines with manual data distribution and custom scaling logic"
+      ]
+    },
+    {
+      "id": 19,
+      "scenario": "A pharmaceutical company needs to process clinical trial data with strict validation rules while maintaining detailed audit logs for regulatory compliance on the Data Intelligence Platform.",
+      "question": "How should they structure their data pipeline?",
+      "correct_answer": "Use Lakeflow Declarative Pipelines with comprehensive expectations, implement detailed audit logging, configure data lineage tracking, and create validation checkpoints.",
+      "distractors": [
+        "Use custom validation scripts with manual approval workflows and external audit trail management",
+        "Implement batch processing with extensive logging and manual compliance validation at each stage",
+        "Use external validation services with API integration and custom regulatory reporting mechanisms",
+        "Configure multiple validation layers with human approval and manual data quality assessments"
+      ]
+    },
+    {
+      "id": 20,
+      "scenario": "A team needs to develop locally using their preferred IDE while executing code on Data Intelligence Platform clusters for testing and debugging purposes.",
+      "question": "What development approach should they implement?",
+      "correct_answer": "Use Databricks Connect to enable local IDE development with remote cluster execution, maintaining local debugging capabilities while leveraging cluster compute power.",
+      "distractors": [
+        "Use notebook-only development with workspace Git integration and manual code synchronization",
+        "Implement custom API integration with manual cluster management and local code deployment",
+        "Use external development environments with manual code upload and cluster job submission",
+        "Configure local Spark environments with manual deployment to Databricks clusters"
+      ]
+    },
+    {
+      "id": 21,
+      "scenario": "A multinational corporation needs to query data across their Snowflake data warehouse, PostgreSQL databases, and Data Intelligence Platform Delta tables in a single analysis.",
+      "question": "What approach should they use for cross-system analytics?",
+      "correct_answer": "Use Lakehouse Federation to query external systems directly from Databricks without data movement, enabling unified analysis across multiple platforms.",
+      "distractors": [
+        "Implement ETL processes to copy all external data into Delta Lake before analysis",
+        "Use external data integration tools with API-based data federation and custom query routing",
+        "Create manual data exports from each system and combine them in Databricks notebooks",
+        "Configure separate connections for each system and manually join results in application code"
+      ]
+    },
+    {
+      "id": 22,
+      "scenario": "A retail chain processes point-of-sale data from thousands of stores on the Data Intelligence Platform and needs to provide both corporate reporting and store-level analytics.",
+      "question": "How should they structure their data architecture for multi-level access?",
+      "correct_answer": "Implement medallion architecture with store-level partitioning, use Unity Catalog for hierarchical permissions, and create aggregated views for different organizational levels.",
+      "distractors": [
+        "Use separate databases per store with manual aggregation and custom corporate reporting workflows",
+        "Implement external analytics services with API-based access and manual data distribution mechanisms",
+        "Configure multiple workspaces with manual data replication and custom access management",
+        "Use external BI tools with direct database access and manual security configuration"
+      ]
+    },
+    {
+      "id": 23,
+      "scenario": "A transportation company tracks vehicle GPS data for fleet management but needs to balance real-time tracking with privacy concerns for drivers using the Data Intelligence Platform.",
+      "question": "What data processing approach addresses both operational and privacy requirements?",
+      "correct_answer": "Implement real-time aggregation for fleet metrics with privacy-preserving techniques, use role-based access for detailed tracking, and configure audit logging for compliance.",
+      "distractors": [
+        "Use manual data collection with periodic updates and minimal tracking for privacy protection",
+        "Implement external tracking services with API integration and third-party privacy management",
+        "Configure delayed processing with anonymization and manual privacy compliance workflows",
+        "Use separate systems for tracking and privacy with manual coordination and custom controls"
+      ]
+    },
+    {
+      "id": 24,
+      "scenario": "A development team needs to deploy the same Lakeflow Declarative Pipeline across development, staging, and production environments with different configurations using the Data Intelligence Platform.",
+      "question": "What deployment strategy should they implement?",
+      "correct_answer": "Use Databricks Asset Bundles with environment-specific configuration files, parameterize pipeline settings, and implement automated deployment workflows.",
+      "distractors": [
+        "Create separate pipeline definitions for each environment with manual synchronization",
+        "Use workspace templates with manual configuration updates and copy-paste deployment",
+        "Implement custom deployment scripts with hardcoded environment settings and manual validation",
+        "Configure external CI/CD tools with manual pipeline deployment and custom environment management"
+      ]
+    },
+    {
+      "id": 25,
+      "scenario": "A news organization processes social media feeds for trending topic analysis on the Data Intelligence Platform, dealing with high-velocity unstructured data with varying quality.",
+      "question": "What ingestion and processing strategy handles this challenging data profile?",
+      "correct_answer": "Use Auto Loader with schema evolution and rescue data columns, implement Lakeflow Declarative Pipelines with flexible expectations, and create quality scoring mechanisms.",
+      "distractors": [
+        "Use external social media APIs with manual data quality assessment and custom processing workflows",
+        "Implement batch processing with strict schema enforcement and rejection of non-conforming data",
+        "Configure multiple specialized pipelines with manual data routing and custom quality checks",
+        "Use external analytics services with API integration and third-party data quality management"
+      ]
+    },
+    {
+      "id": 26,
+      "scenario": "A large enterprise needs to optimize query performance on the Data Intelligence Platform for frequently accessed customer data tables that have grown to several terabytes.",
+      "question": "What optimization techniques should they implement?",
+      "correct_answer": "Implement liquid clustering on frequently filtered columns, use Delta Cache for hot data, configure auto-optimize settings, and apply Z-ordering for better data layout.",
+      "distractors": [
+        "Use traditional partitioning with manual partition pruning and custom index management",
+        "Implement external caching layers with API-based data access and manual cache invalidation",
+        "Configure separate smaller tables with manual data distribution and application-level joins",
+        "Use external data warehouses with specialized indexing and custom query optimization"
+      ]
+    },
+    {
+      "id": 27,
+      "scenario": "A manufacturing company wants to predict equipment failures by analyzing sensor data patterns on the Data Intelligence Platform, requiring both historical analysis and real-time monitoring.",
+      "question": "What data architecture supports both analytical and operational use cases?",
+      "correct_answer": "Implement medallion architecture with real-time streaming to Bronze/Silver layers, create Gold layer for ML features, and use both batch and streaming access patterns.",
+      "distractors": [
+        "Use separate systems for historical analysis and real-time monitoring with manual data synchronization",
+        "Implement external ML platforms with API-based data access and custom model deployment workflows",
+        "Configure time-series databases with specialized analytics and custom alerting mechanisms",
+        "Use external IoT platforms with integrated analytics and third-party prediction services"
+      ]
+    },
+    {
+      "id": 28,
+      "scenario": "A financial services firm needs to process transaction data from multiple countries with different regulatory requirements and data residency constraints on the Data Intelligence Platform.",
+      "question": "How should they structure their multi-region data architecture?",
+      "correct_answer": "Use region-specific workspaces with local data storage, implement federated governance through Unity Catalog, and configure region-aware data processing workflows.",
+      "distractors": [
+        "Use centralized processing with manual compliance validation and custom data residency management",
+        "Implement separate systems per region with manual data sharing and custom integration mechanisms",
+        "Configure external compliance services with API integration and third-party regulatory management",
+        "Use cloud-native multi-region services with automatic compliance and managed data residency"
+      ]
+    },
+    {
+      "id": 29,
+      "scenario": "A streaming media company analyzes viewer behavior to optimize content recommendations on the Data Intelligence Platform, but their current pipeline has inconsistent latency affecting user experience.",
+      "question": "What optimization should they implement for consistent low-latency processing?",
+      "correct_answer": "Optimize trigger intervals and micro-batch sizing, implement proper watermarking, use Delta Cache for frequent lookups, and configure appropriate cluster resources.",
+      "distractors": [
+        "Switch to batch processing with cached results and manual recommendation updates every hour",
+        "Use external recommendation engines with API integration and custom caching mechanisms",
+        "Implement in-memory processing with manual state management and custom optimization logic",
+        "Configure multiple parallel streams with load balancing and custom latency management"
+      ]
+    },
+    {
+      "id": 30,
+      "scenario": "A research institution collaborates with external organizations and needs to share specific datasets while maintaining control over access and usage using the Data Intelligence Platform.",
+      "question": "What secure data sharing strategy should they implement?",
+      "correct_answer": "Use Delta Sharing with controlled recipients, implement access logging and monitoring, configure time-limited shares, and maintain detailed audit trails.",
+      "distractors": [
+        "Use cloud storage sharing with access key management and manual usage monitoring",
+        "Implement API-based data access with custom authentication and manual rate limiting",
+        "Configure cross-workspace replication with manual access management and custom security controls",
+        "Use external data marketplaces with third-party access management and automated sharing"
+      ]
+    },
+    {
+      "id": 31,
+      "scenario": "A data engineering team on the Data Intelligence Platform notices their Delta tables have accumulated thousands of small files, significantly impacting query performance.",
+      "question": "What optimization strategy should they implement to resolve the small files problem?",
+      "correct_answer": "Use liquid clustering to automatically optimize file layouts, enable auto-optimize on tables, run OPTIMIZE commands regularly, and configure appropriate trigger intervals.",
+      "distractors": [
+        "Implement manual file compaction with custom scripts and scheduled maintenance windows",
+        "Use external data processing tools with specialized file management and custom optimization",
+        "Configure separate staging areas with manual file consolidation before loading to Delta tables",
+        "Implement custom partitioning strategies with manual file size monitoring and maintenance"
+      ]
+    },
+    {
+      "id": 32,
+      "scenario": "A telecommunications provider analyzes network performance data to predict and prevent outages on the Data Intelligence Platform, requiring both real-time alerting and historical pattern analysis.",
+      "question": "What architecture supports both operational monitoring and predictive analytics?",
+      "correct_answer": "Implement streaming for real-time metrics with alerting, use medallion architecture for historical analysis, integrate ML models for prediction, and configure automated responses.",
+      "distractors": [
+        "Use separate monitoring and analytics systems with manual data sharing and custom integration",
+        "Implement external monitoring services with API integration and third-party predictive analytics",
+        "Configure batch processing with periodic analysis and manual alerting for network issues",
+        "Use external network management tools with custom integration and manual predictive workflows"
+      ]
+    },
+    {
+      "id": 33,
+      "scenario": "A e-learning platform tracks student progress and engagement to provide personalized learning paths while respecting privacy regulations using the Data Intelligence Platform.",
+      "question": "How should they balance personalization with privacy protection?",
+      "correct_answer": "Implement privacy-preserving aggregations, use pseudonymization techniques, configure role-based access to detailed data, and create anonymized datasets for analytics.",
+      "distractors": [
+        "Use complete anonymization with statistical analysis and manual personalization algorithms",
+        "Implement external personalization services with API integration and third-party privacy management",
+        "Configure manual privacy reviews with human oversight and custom compliance workflows",
+        "Use separate systems for personalization and privacy with manual coordination mechanisms"
+      ]
+    },
+    {
+      "id": 34,
+      "scenario": "A logistics company wants to implement near real-time inventory tracking across warehouses while maintaining consistency and handling network partitions on the Data Intelligence Platform.",
+      "question": "What architecture ensures data consistency in distributed warehouse operations?",
+      "correct_answer": "Use streaming with appropriate ordering guarantees, implement conflict resolution strategies, configure proper checkpointing, and design for eventual consistency.",
+      "distractors": [
+        "Use centralized processing with manual synchronization and custom conflict resolution workflows",
+        "Implement external inventory systems with API integration and third-party consistency management",
+        "Configure batch processing with periodic synchronization and manual consistency checks",
+        "Use separate systems per warehouse with manual coordination and custom integration mechanisms"
+      ]
+    },
+    {
+      "id": 35,
+      "scenario": "A financial institution processes high-frequency trading data requiring ultra-low latency processing while maintaining complete audit trails on the Data Intelligence Platform.",
+      "question": "What processing approach balances speed with compliance requirements?",
+      "correct_answer": "Use optimized streaming with minimal latency triggers, implement efficient audit logging without impacting performance, and configure appropriate data retention policies.",
+      "distractors": [
+        "Use in-memory processing with manual audit trail compilation and custom compliance reporting",
+        "Implement external trading systems with API integration and third-party audit management",
+        "Configure batch processing with delayed compliance validation and manual audit workflows",
+        "Use separate systems for trading and compliance with manual coordination and custom controls"
+      ]
+    },
+    {
+      "id": 36,
+      "scenario": "A smart city initiative collects data from various sensors (traffic, air quality, noise) to optimize city operations while protecting citizen privacy using the Data Intelligence Platform.",
+      "question": "How should they architect the data platform for multi-purpose civic analytics?",
+      "correct_answer": "Implement federated data ingestion with privacy-preserving aggregations, use medallion architecture for different use cases, and configure role-based access for different city departments.",
+      "distractors": [
+        "Use separate systems per sensor type with manual data integration and custom analytics workflows",
+        "Implement external smart city platforms with API integration and third-party data management",
+        "Configure centralized storage with manual privacy reviews and custom access control mechanisms",
+        "Use external cloud services with automated privacy controls and managed civic analytics platforms"
+      ]
+    },
+    {
+      "id": 37,
+      "scenario": "A media company wants to analyze video content for automated tagging and content moderation on the Data Intelligence Platform, processing both uploaded videos and live streams.",
+      "question": "What architecture handles both batch video processing and real-time stream analysis?",
+      "correct_answer": "Use unified Delta Lake storage for both batch and streaming access, implement different processing pipelines for uploads vs live content, and configure appropriate compute resources.",
+      "distractors": [
+        "Use separate systems for batch and streaming with manual coordination and custom data management",
+        "Implement external media processing services with API integration and third-party content analysis",
+        "Configure specialized media databases with custom analytics and manual content moderation workflows",
+        "Use external cloud media services with automated processing and managed content analysis platforms"
+      ]
+    },
+    {
+      "id": 38,
+      "scenario": "A insurance company processes claims data with complex business rules and regulatory requirements on the Data Intelligence Platform, needing both automated processing and manual review capabilities.",
+      "question": "How should they design workflows that combine automation with human oversight?",
+      "correct_answer": "Implement Lakeflow Declarative Pipelines with business rule expectations, create exception handling for manual review, and configure audit trails for all processing decisions.",
+      "distractors": [
+        "Use external workflow systems with API integration and manual business rule implementation",
+        "Implement custom processing scripts with manual validation and hard-coded business logic",
+        "Configure external insurance platforms with automated processing and third-party rule management",
+        "Use separate systems for automation and manual review with custom coordination mechanisms"
+      ]
+    },
+    {
+      "id": 39,
+      "scenario": "A renewable energy company collects sensor data from wind turbines and solar panels across multiple time zones on the Data Intelligence Platform, requiring unified analytics despite varying data arrival patterns.",
+      "question": "How should they handle multi-timezone data ingestion and processing?",
+      "correct_answer": "Use Auto Loader with timestamp normalization to UTC, implement watermarking for late-arriving data across time zones, and configure timezone-aware aggregations in Lakeflow Declarative Pipelines.",
+      "distractors": [
+        "Process each timezone separately with manual data synchronization and custom aggregation logic",
+        "Use external time-series databases with specialized timezone handling and custom integration",
+        "Implement client-side timezone conversion with manual data validation and custom processing",
+        "Configure separate pipelines per timezone with manual coordination and custom analytics"
+      ]
+    },
+    {
+      "id": 40,
+      "scenario": "A gaming company needs to process player telemetry data for both real-time anti-cheat detection and offline analytics on the Data Intelligence Platform, handling millions of events per second.",
+      "question": "What architecture supports both high-throughput real-time processing and complex batch analytics?",
+      "correct_answer": "Implement streaming ingestion with liquid clustering for optimal performance, use Delta tables for unified access, and configure separate compute resources for real-time vs batch workloads.",
+      "distractors": [
+        "Use separate systems for real-time and batch processing with manual data synchronization",
+        "Implement external gaming analytics platforms with API integration and specialized processing",
+        "Configure in-memory processing with periodic persistence and custom state management",
+        "Use external anti-cheat services with manual integration and custom analytics workflows"
+      ]
+    },
+    {
+      "id": 41,
+      "scenario": "A pharmaceutical research company needs to share clinical trial data with multiple research partners while maintaining strict access controls and audit trails using the Data Intelligence Platform.",
+      "question": "How should they implement secure multi-party data collaboration?",
+      "correct_answer": "Use Delta Sharing with partner-specific shares, implement detailed access logging, configure fine-grained permissions per partner, and maintain comprehensive audit trails.",
+      "distractors": [
+        "Use encrypted file sharing with manual access management and custom audit mechanisms",
+        "Implement API-based data access with custom authentication and manual permission management",
+        "Configure separate workspaces per partner with manual data replication and access controls",
+        "Use external data collaboration platforms with third-party security and manual integration"
+      ]
+    },
+    {
+      "id": 42,
+      "scenario": "A supply chain company needs to integrate data from SAP, Oracle databases, and real-time IoT sensors for unified supply chain visibility on the Data Intelligence Platform.",
+      "question": "What integration approach provides unified analytics across heterogeneous data sources?",
+      "correct_answer": "Use Lakehouse Federation to query SAP and Oracle directly, implement Auto Loader for IoT data ingestion, and create unified views combining all data sources.",
+      "distractors": [
+        "Implement ETL processes to copy all data into Delta Lake with manual synchronization",
+        "Use external integration platforms with API-based data federation and custom processing",
+        "Configure separate analytics for each system with manual report consolidation",
+        "Implement custom connectors with manual data extraction and transformation workflows"
+      ]
+    },
+    {
+      "id": 43,
+      "scenario": "A retail company wants to optimize their customer segmentation models by analyzing purchase patterns, but their current Delta tables have poor query performance due to data layout issues.",
+      "question": "What optimization techniques should they apply to improve analytical query performance?",
+      "correct_answer": "Implement liquid clustering on customer_id and purchase_date columns, enable auto-optimize for automatic file compaction, use Delta Cache for frequently accessed data, and apply OPTIMIZE with Z-ordering.",
+      "distractors": [
+        "Use traditional partitioning with manual partition management and custom indexing strategies",
+        "Implement external caching layers with Redis integration and manual cache invalidation",
+        "Configure separate tables per customer segment with manual data distribution and joins",
+        "Use external analytics databases with specialized columnar storage and custom optimization"
+      ]
+    },
+    {
+      "id": 44,
+      "scenario": "A technology startup needs to implement both CI/CD for their data pipelines and cost optimization on the Data Intelligence Platform as they scale from prototype to production.",
+      "question": "What combined strategy addresses both deployment automation and cost management?",
+      "correct_answer": "Use Databricks Asset Bundles for automated deployments with environment-specific configurations, implement job clusters instead of all-purpose clusters, and configure auto-termination policies.",
+      "distractors": [
+        "Use manual deployment processes with cost monitoring and periodic resource optimization",
+        "Implement external CI/CD tools with dedicated high-performance clusters for consistent results",
+        "Configure workspace templates with manual scaling and premium compute for reliability",
+        "Use external orchestration with reserved instances and manual cost tracking mechanisms"
+      ]
+    },
+    {
+      "id": 45,
+      "scenario": "A healthcare provider needs to implement real-time patient monitoring analytics while ensuring HIPAA compliance and maintaining audit trails on the Data Intelligence Platform.",
+      "question": "What architecture ensures both real-time capabilities and regulatory compliance?",
+      "correct_answer": "Implement streaming pipelines with Unity Catalog governance, use column masking for PII protection, enable comprehensive audit logging, and configure role-based access controls.",
+      "distractors": [
+        "Use batch processing with manual compliance validation and periodic audit reports",
+        "Implement external healthcare analytics platforms with API integration and third-party compliance",
+        "Configure separate systems for monitoring and compliance with manual coordination",
+        "Use external monitoring services with custom HIPAA compliance and manual audit trails"
+      ]
+    },
+    {
+      "id": 46,
+      "scenario": "A financial trading firm needs to connect their local development team to production Data Intelligence Platform clusters for debugging live trading algorithms without affecting production workloads.",
+      "question": "What development approach provides safe production access for debugging?",
+      "correct_answer": "Use Databricks Connect to enable local IDE debugging against separate development clusters that mirror production configuration, with read-only access to production data copies.",
+      "distractors": [
+        "Provide direct access to production clusters with manual monitoring and limited time windows",
+        "Use notebook-based development with production cluster sharing and manual access controls",
+        "Implement external development environments with manual data synchronization and testing",
+        "Configure separate production workspaces with manual data replication and access management"
+      ]
+    },
+    {
+      "id": 47,
+      "scenario": "A multinational bank needs to analyze transaction patterns across their data warehouse, external credit scoring APIs, and real-time payment streams on the Data Intelligence Platform.",
+      "question": "How should they architect unified analytics across internal and external data sources?",
+      "correct_answer": "Use Lakehouse Federation for data warehouse queries, implement API connectors for credit scoring data, and use streaming ingestion for payment data, all unified through Delta Lake tables.",
+      "distractors": [
+        "Implement ETL processes to centralize all data in Delta Lake with batch synchronization",
+        "Use external data integration platforms with manual orchestration and custom processing",
+        "Configure separate analytics environments for each data source with manual report consolidation",
+        "Implement custom API gateways with manual data federation and application-level joins"
+      ]
+    },
+    {
+      "id": 48,
+      "scenario": "A logistics company processes GPS tracking data from delivery vehicles on the Data Intelligence Platform, but query performance degrades significantly as data volume grows beyond 50TB.",
+      "question": "What performance optimization strategy should they implement for large-scale geospatial analytics?",
+      "correct_answer": "Implement liquid clustering on location and timestamp columns, use Delta Cache for hot zones, configure predictive optimization, and apply geospatial indexing techniques.",
+      "distractors": [
+        "Use traditional date-based partitioning with manual partition pruning and custom indexing",
+        "Implement external geospatial databases with specialized indexing and custom integration",
+        "Configure data archival with manual tiering and separate analytics for historical data",
+        "Use external analytics services with geospatial optimization and API-based access"
+      ]
+    },
+    {
+      "id": 49,
+      "scenario": "A research university wants to share anonymized student performance datasets with external research partners while maintaining granular control over data access and usage tracking.",
+      "question": "What data sharing approach provides both collaboration and governance?",
+      "correct_answer": "Use Delta Sharing with anonymized data views, implement detailed access logging and usage tracking, configure partner-specific shares with time limits, and maintain comprehensive audit trails.",
+      "distractors": [
+        "Use cloud storage sharing with manual anonymization and access key management",
+        "Implement API-based data access with custom authentication and manual usage monitoring",
+        "Configure external research platforms with data upload and third-party governance",
+        "Use external collaboration tools with manual data preparation and custom access controls"
+      ]
+    },
+    {
+      "id": 50,
+      "scenario": "A streaming entertainment company needs to optimize their recommendation engine that processes viewer behavior data on the Data Intelligence Platform, but current liquid clustering isn't improving query performance as expected.",
+      "question": "What advanced optimization techniques should they implement to improve clustering effectiveness?",
+      "correct_answer": "Analyze clustering key selection based on query patterns, implement multi-dimensional clustering with viewer_id and content_category, configure auto-optimize with appropriate triggers, and monitor clustering metrics.",
+      "distractors": [
+        "Revert to traditional partitioning with manual optimization and custom performance tuning",
+        "Use external recommendation engines with specialized data structures and custom optimization",
+        "Implement in-memory processing with manual data layout optimization and custom clustering",
+        "Configure external analytics platforms with specialized recommendation algorithms and optimization"
+      ]
+    }
+  ]
+}

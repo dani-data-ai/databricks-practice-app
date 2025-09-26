@@ -1,0 +1,654 @@
+{
+  "scenario_questions_rewritten": [
+    {
+      "id": 51,
+      "domain": "Development & Ingestion",
+      "scenario": "A data engineer at a retail company needs to incrementally load new customer transaction files that arrive in cloud storage throughout the day. The files are in JSON format and the schema occasionally changes when new transaction types are introduced.",
+      "question": "What Auto Loader configuration should they use to handle schema changes automatically?",
+      "correct_answer": "Configure Auto Loader with `cloudFiles.inferColumnTypes=true` and `cloudFiles.schemaEvolutionMode='addNewColumns'` to automatically handle new fields in the JSON files.",
+      "distractors": [
+        "Use batch processing with scheduled jobs and manual schema validation before processing",
+        "Configure streaming with fixed schema enforcement and rejection of non-conforming files",
+        "Implement custom Python scripts with manual schema detection and validation logic",
+        "Use external ETL tools with predefined schema mapping and manual evolution management"
+      ]
+    },
+    {
+      "id": 52,
+      "domain": "Development & Ingestion",
+      "scenario": "A logistics company receives CSV files from multiple shipping partners, each with different column names but similar data. They need to standardize the data before loading into Delta tables on the Data Intelligence Platform.",
+      "question": "How should they handle the schema harmonization during ingestion?",
+      "correct_answer": "Use Auto Loader with `cloudFiles.schemaHints` to map different column names to standardized fields and apply transformations during the streaming process.",
+      "distractors": [
+        "Create separate tables for each partner and manually merge them downstream",
+        "Use external data preparation tools to standardize files before ingestion",
+        "Implement custom UDFs to rename columns after loading into staging tables",
+        "Configure manual file preprocessing with schema validation before Auto Loader"
+      ]
+    },
+    {
+      "id": 53,
+      "domain": "Data Processing & Transformations",
+      "scenario": "A marketing analytics team needs to aggregate customer purchase data by region and product category. They're using Spark SQL on the Data Intelligence Platform and want to optimize performance for this frequently-run query.",
+      "question": "What Spark SQL syntax and optimization approach should they use?",
+      "correct_answer": "Use `SELECT region, product_category, SUM(purchase_amount) FROM transactions GROUP BY region, product_category` with broadcast join for small dimension tables.",
+      "distractors": [
+        "Use nested subqueries with individual aggregations for each region and category combination",
+        "Implement custom UDFs for aggregation logic with manual parallelization across partitions",
+        "Use window functions with PARTITION BY for all aggregation operations",
+        "Configure external aggregation services with API-based data processing"
+      ]
+    },
+    {
+      "id": 54,
+      "domain": "Data Processing & Transformations",
+      "scenario": "A financial services company processes transaction data where they need to explode an array column containing multiple payment methods per transaction, then flatten nested JSON structures within each payment method.",
+      "question": "What combination of Spark functions should they use?",
+      "correct_answer": "Use `explode()` to create separate rows from the payment methods array, then `flatten()` to remove one level of nesting from the JSON structures.",
+      "distractors": [
+        "Use flatten() first to normalize arrays, then explode() to create individual records",
+        "Implement custom UDFs to manually parse JSON structures and create separate columns",
+        "Use external JSON processing libraries with custom transformation logic",
+        "Configure schema inference with automatic array and JSON handling"
+      ]
+    },
+    {
+      "id": 55,
+      "domain": "Performance Optimization",
+      "scenario": "A data engineering team notices their Spark job processing 500GB of sales data is running out of memory during aggregation operations. The cluster has sufficient total memory, but tasks are failing with OutOfMemoryError.",
+      "question": "What's the most likely cause and solution for this memory issue?",
+      "correct_answer": "Data skew is causing uneven partition distribution; use salting techniques or repartition by a more evenly distributed key to balance the workload.",
+      "distractors": [
+        "Increase driver memory allocation and configure garbage collection optimization settings",
+        "Use external memory management tools with custom heap size configuration",
+        "Implement disk-based processing with manual spill-to-disk mechanisms",
+        "Configure multiple smaller clusters with manual data distribution and processing"
+      ]
+    },
+    {
+      "id": 56,
+      "domain": "Performance Optimization",
+      "scenario": "An e-commerce company needs to optimize query performance for their product catalog table. Customer searches frequently filter by category, brand, and price range on a 50TB table.",
+      "question": "What Delta Lake optimization technique should they implement?",
+      "correct_answer": "Apply liquid clustering on category, brand, and price columns to automatically optimize data layout for these frequently filtered columns.",
+      "distractors": [
+        "Use traditional partitioning by category with manual partition management",
+        "Implement external indexing systems with custom query optimization",
+        "Configure in-memory caching for the entire table with manual cache management",
+        "Create separate tables for each category and implement federation logic"
+      ]
+    },
+    {
+      "id": 57,
+      "domain": "Performance Optimization",
+      "scenario": "A data scientist complains that their analytical queries on a customer behavior dataset are taking too long. The data engineer notices the DataFrame operations include multiple join operations followed by aggregations.",
+      "question": "What caching strategy should they implement to improve performance?",
+      "correct_answer": "Use `df.cache()` or `df.persist(StorageLevel.MEMORY_AND_DISK)` on intermediate DataFrames that are accessed multiple times in the query plan.",
+      "distractors": [
+        "Cache the final result set only to optimize the last step of processing",
+        "Implement external caching services with API-based data retrieval mechanisms",
+        "Use disk-only caching to avoid memory pressure on the cluster",
+        "Configure automatic caching for all DataFrames regardless of usage patterns"
+      ]
+    },
+    {
+      "id": 58,
+      "domain": "Performance Optimization",
+      "scenario": "A streaming application processes IoT sensor data and needs to handle varying data arrival rates throughout the day. During peak hours, the application falls behind and cannot keep up with the incoming data rate.",
+      "question": "What Spark Structured Streaming configuration should they adjust?",
+      "correct_answer": "Configure `maxFilesPerTrigger` and `maxBytesPerTrigger` to control batch sizes, and implement auto-scaling clusters to handle varying workloads.",
+      "distractors": [
+        "Increase watermark delay to allow more time for late-arriving data processing",
+        "Use manual trigger mode with custom scheduling based on data volume",
+        "Implement external message queuing with rate limiting and manual processing",
+        "Configure multiple parallel streams with manual load balancing logic"
+      ]
+    },
+    {
+      "id": 59,
+      "domain": "Lakeflow Declarative Pipelines (LDP)",
+      "scenario": "A healthcare organization wants to build a data pipeline that validates patient data quality and automatically quarantines records that fail HIPAA compliance checks while allowing valid records to continue processing.",
+      "question": "How should they configure Lakeflow Declarative Pipeline expectations for this scenario?",
+      "correct_answer": "Use expectations with 'DROP ROW' violation mode for HIPAA validation rules and create a separate quarantine table to capture the dropped records for manual review.",
+      "distractors": [
+        "Use 'WARN' mode for all expectations and rely on downstream manual validation",
+        "Implement 'FAIL UPDATE' mode to stop the entire pipeline when any violation occurs",
+        "Create separate pipelines for validation and processing with manual coordination",
+        "Use external compliance validation services with API-based data quality checks"
+      ]
+    },
+    {
+      "id": 60,
+      "domain": "Lakeflow Declarative Pipelines (LDP)",
+      "scenario": "A supply chain company needs to implement a pipeline where inventory updates from multiple warehouses are processed sequentially, with each warehouse's data depending on the completion of the previous warehouse's processing.",
+      "question": "How should they structure the dependencies in their Lakeflow Declarative Pipeline?",
+      "correct_answer": "Use the LIVE keyword to reference upstream tables and define proper table dependencies, ensuring the pipeline automatically orchestrates the sequential processing based on data lineage.",
+      "distractors": [
+        "Create separate pipelines for each warehouse and use external scheduling tools",
+        "Implement manual triggers with custom timing logic between warehouse processing",
+        "Use external workflow orchestration tools with API-based pipeline coordination",
+        "Configure parallel processing with manual data synchronization between warehouses"
+      ]
+    },
+    {
+      "id": 61,
+      "domain": "Lakeflow Declarative Pipelines (LDP)",
+      "scenario": "A telecommunications company receives call detail records (CDRs) via streaming and needs to track changes to customer plans over time, maintaining a complete history of all plan modifications for billing purposes.",
+      "question": "What LDP pattern should they implement for this slowly changing dimension scenario?",
+      "correct_answer": "Use `APPLY CHANGES INTO` with sequence columns to handle SCD Type 2 logic automatically, maintaining complete history of customer plan changes with effective dates.",
+      "distractors": [
+        "Implement manual MERGE operations with custom versioning logic and timestamp management",
+        "Use streaming aggregations with windowing functions to track plan changes",
+        "Create separate historical tables with manual data archival and versioning",
+        "Use external change data capture tools with custom SCD implementation"
+      ]
+    },
+    {
+      "id": 62,
+      "domain": "Lakeflow Declarative Pipelines (LDP)",
+      "scenario": "A financial institution's compliance team requires visibility into data quality metrics for their transaction processing pipeline to ensure regulatory requirements are met.",
+      "question": "Where can they monitor data quality expectations and pipeline performance?",
+      "correct_answer": "Use the Lakeflow Declarative Pipeline UI under the Expectations tab for each dataset, which shows passed, failed, and dropped record counts with detailed metrics.",
+      "distractors": [
+        "Configure external monitoring tools with custom API integration for data quality tracking",
+        "Use Spark UI to manually analyze task metrics and identify data quality issues",
+        "Implement custom logging solutions with manual metric compilation and reporting",
+        "Use system tables exclusively with custom queries for data quality monitoring"
+      ]
+    },
+    {
+      "id": 63,
+      "domain": "Unity Catalog & Governance",
+      "scenario": "A multinational corporation needs to set up data governance where the European division can only access customer data for EU customers, while the US division can only access US customer data.",
+      "question": "How should they implement this regional data access control in Unity Catalog?",
+      "correct_answer": "Create row filters using functions like `current_user()` or user attributes to dynamically filter data based on the user's regional assignment and customer location.",
+      "distractors": [
+        "Create separate catalogs for each region with manual data replication and access management",
+        "Use workspace-level isolation with manual user provisioning and data copying",
+        "Implement application-level filtering with custom authorization and data access logic",
+        "Configure external identity management with manual permission synchronization"
+      ]
+    },
+    {
+      "id": 64,
+      "domain": "Unity Catalog & Governance",
+      "scenario": "A healthcare provider needs to share anonymized patient outcome data with medical researchers while ensuring that no personally identifiable information is accessible to the research team.",
+      "question": "What Unity Catalog features should they configure for secure external data sharing?",
+      "correct_answer": "Use Delta Sharing to create external shares with pre-anonymized views, implement column masks for any remaining sensitive fields, and configure access monitoring.",
+      "distractors": [
+        "Use cloud storage sharing with manual data anonymization and access key management",
+        "Implement API-based data access with custom anonymization and manual validation",
+        "Create separate external databases with manual data export and anonymization",
+        "Use external research platforms with manual data preparation and custom access controls"
+      ]
+    },
+    {
+      "id": 65,
+      "domain": "Unity Catalog & Governance",
+      "scenario": "An insurance company has different teams (underwriting, claims, fraud) that need different levels of access to the same customer data. Fraud investigators need full access, while underwriters only need aggregated risk scores.",
+      "question": "How should they structure Unity Catalog permissions for this multi-team access pattern?",
+      "correct_answer": "Create different views for each team's needs, grant appropriate permissions to each view, and use column masks or row filters to control data visibility based on user roles.",
+      "distractors": [
+        "Create separate tables for each team with manual data synchronization and updates",
+        "Use application-level access controls with custom authorization and data filtering",
+        "Implement workspace isolation with manual user management and data replication",
+        "Configure external access management systems with custom integration and permissions"
+      ]
+    },
+    {
+      "id": 66,
+      "domain": "Unity Catalog & Governance",
+      "scenario": "A technology company needs to track which data scientists accessed which customer datasets for their machine learning experiments to comply with data protection regulations.",
+      "question": "What Unity Catalog feature provides this access tracking capability?",
+      "correct_answer": "Enable audit logging to automatically track all data access patterns, user activities, and table queries for comprehensive compliance reporting.",
+      "distractors": [
+        "Implement custom logging solutions with manual access tracking and user activity monitoring",
+        "Use application-level logging with custom audit trail compilation and reporting",
+        "Configure external monitoring tools with API-based access tracking and custom analytics",
+        "Use cluster-level logging with manual log analysis and custom compliance reporting"
+      ]
+    },
+    {
+      "id": 67,
+      "domain": "Unity Catalog & Governance",
+      "scenario": "A retail company wants to provide their business intelligence team with read access to sales data but ensure they cannot accidentally modify or delete the underlying tables.",
+      "question": "What Unity Catalog permission configuration should they implement?",
+      "correct_answer": "Grant SELECT permissions on the specific tables or catalog/schema level to the BI team, explicitly avoiding any MODIFY, DELETE, or OWNER permissions.",
+      "distractors": [
+        "Create read-only replicas of tables with manual synchronization and access management",
+        "Use application-level read-only modes with custom authorization and data protection",
+        "Implement external BI tools with read-only connectors and manual permission management",
+        "Configure workspace-level restrictions with manual user access controls and monitoring"
+      ]
+    },
+    {
+      "id": 68,
+      "domain": "Productionizing Data Pipelines",
+      "scenario": "A data engineering team needs to deploy their Databricks notebooks and jobs across development, staging, and production environments with different cluster configurations and connection parameters.",
+      "question": "What Databricks deployment approach should they use for environment management?",
+      "correct_answer": "Use Databricks Asset Bundles with environment-specific YAML configuration files to parameterize cluster settings, connection strings, and deployment targets.",
+      "distractors": [
+        "Use manual copy-paste deployment with hardcoded environment settings in each notebook",
+        "Implement custom deployment scripts with manual environment configuration and validation",
+        "Use external CI/CD tools with manual Databricks API calls and custom environment management",
+        "Configure workspace templates with manual parameter updates for each environment"
+      ]
+    },
+    {
+      "id": 69,
+      "domain": "Productionizing Data Pipelines",
+      "scenario": "A financial services company runs critical nightly batch jobs that process regulatory reports. They need to ensure these jobs complete successfully and receive immediate notification if any job fails.",
+      "question": "What monitoring and alerting strategy should they implement?",
+      "correct_answer": "Configure job failure notifications through email or webhook integrations, use system tables to monitor job performance, and implement retry policies for transient failures.",
+      "distractors": [
+        "Use external monitoring tools with manual job status checking and custom alerting",
+        "Implement custom logging solutions with manual failure detection and notification",
+        "Configure manual monitoring with scheduled checks and email notifications",
+        "Use external orchestration tools with custom alerting and manual intervention procedures"
+      ]
+    },
+    {
+      "id": 70,
+      "domain": "Productionizing Data Pipelines",
+      "scenario": "A streaming media company needs to handle sensitive API keys and database passwords in their production data pipelines running on the Data Intelligence Platform.",
+      "question": "What is the secure approach for managing these credentials?",
+      "correct_answer": "Store secrets in Databricks Secret Scopes backed by cloud key management services (Azure Key Vault, AWS Secrets Manager) and access them using dbutils.secrets.get().",
+      "distractors": [
+        "Store credentials as environment variables in cluster configuration with basic encryption",
+        "Use hardcoded credentials in notebooks with manual access control and monitoring",
+        "Implement external credential management with API-based access and custom security",
+        "Configure file-based credential storage with manual encryption and access controls"
+      ]
+    },
+    {
+      "id": 71,
+      "domain": "Productionizing Data Pipelines",
+      "scenario": "A logistics company's data pipeline occasionally fails due to temporary network issues when connecting to external APIs. They want the pipeline to automatically retry failed tasks without manual intervention.",
+      "question": "How should they configure fault tolerance for their production jobs?",
+      "correct_answer": "Configure job retry policies with exponential backoff, implement proper error handling with try-catch blocks, and use dead letter queues for permanently failed records.",
+      "distractors": [
+        "Use manual monitoring with immediate human intervention for all failures",
+        "Implement external workflow tools with custom retry logic and manual coordination",
+        "Configure parallel job execution with manual failover and custom error handling",
+        "Use external monitoring services with manual restart procedures and custom alerting"
+      ]
+    },
+    {
+      "id": 72,
+      "domain": "Productionizing Data Pipelines",
+      "scenario": "A healthcare organization needs to ensure their data processing jobs run with consistent performance and isolated resources, without interference from interactive development work.",
+      "question": "What cluster strategy should they use for production workloads?",
+      "correct_answer": "Use dedicated job clusters that are created for each job run, providing isolation and cost efficiency compared to shared all-purpose clusters.",
+      "distractors": [
+        "Use shared all-purpose clusters with manual resource allocation and usage monitoring",
+        "Implement external compute services with API-based job execution and custom resource management",
+        "Configure high-performance clusters with permanent allocation and manual job scheduling",
+        "Use serverless compute exclusively with automatic scaling and premium performance tiers"
+      ]
+    },
+    {
+      "id": 73,
+      "domain": "Productionizing Data Pipelines",
+      "scenario": "A data engineering team needs to understand the compute costs and resource utilization patterns of their production jobs to optimize spending on the Data Intelligence Platform.",
+      "question": "What Databricks features should they use for cost monitoring and optimization?",
+      "correct_answer": "Use system tables like `system.billing.usage` and `system.compute.clusters` to monitor costs and resource utilization patterns for optimization insights.",
+      "distractors": [
+        "Implement external cost monitoring tools with API integration and custom analytics",
+        "Use manual cost tracking with spreadsheet-based analysis and periodic reviews",
+        "Configure external cloud billing tools with custom Databricks integration and reporting",
+        "Use cluster-level monitoring with manual cost calculation and optimization analysis"
+      ]
+    },
+    {
+      "id": 74,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A data engineer needs to process large datasets efficiently by ensuring that queries only read the specific partitions that contain relevant data based on filter conditions.",
+      "question": "What optimization technique should they implement to minimize data scanning?",
+      "correct_answer": "Implement partition pruning by organizing tables with appropriate partition columns and ensuring queries include partition filters in WHERE clauses.",
+      "distractors": [
+        "Use column-level indexing with custom optimization and manual query rewriting",
+        "Implement external caching systems with query result storage and automatic invalidation",
+        "Configure in-memory processing with manual data locality optimization and caching",
+        "Use external query optimization tools with custom rule-based query rewriting"
+      ]
+    },
+    {
+      "id": 75,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A financial trading firm processes high-frequency market data and needs to optimize join operations between large fact tables and smaller dimension tables on the Data Intelligence Platform.",
+      "question": "What join optimization strategy should they implement?",
+      "correct_answer": "Use broadcast joins for small dimension tables (typically <200MB) to avoid expensive shuffle operations and improve join performance.",
+      "distractors": [
+        "Use sort-merge joins exclusively with manual data sorting and custom optimization",
+        "Implement external join processing with specialized hardware and custom algorithms",
+        "Configure parallel hash joins with manual partitioning and custom load balancing",
+        "Use external database systems with specialized join optimization and custom integration"
+      ]
+    },
+    {
+      "id": 76,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A retail company's analytics team reports that their Delta tables have accumulated thousands of small files over time, causing query performance degradation.",
+      "question": "What Delta Lake maintenance operation should they implement to resolve this issue?",
+      "correct_answer": "Run OPTIMIZE operations to compact small files into larger ones, and consider enabling auto-optimize to prevent future small file accumulation.",
+      "distractors": [
+        "Use external file management tools with custom compaction and optimization algorithms",
+        "Implement manual file reorganization with custom scripts and scheduled maintenance",
+        "Configure external storage optimization with specialized file systems and custom management",
+        "Use manual table restructuring with complete data reload and custom optimization"
+      ]
+    },
+    {
+      "id": 77,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A data scientist complains that their iterative machine learning workload is slow because the same large dataset is being read from storage multiple times during model training.",
+      "question": "What Spark optimization should the data engineer implement?",
+      "correct_answer": "Cache the frequently accessed dataset using `df.cache()` or `df.persist()` to store it in memory and avoid repeated reads from storage.",
+      "distractors": [
+        "Use external caching systems with API-based data access and manual cache management",
+        "Implement data preprocessing with manual optimization and custom caching logic",
+        "Configure external storage acceleration with specialized hardware and custom optimization",
+        "Use manual data replication with custom distribution and optimization strategies"
+      ]
+    },
+    {
+      "id": 78,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A telecommunications company needs to remove old transaction log files from their Delta tables to reclaim storage space while maintaining the ability to time travel for regulatory compliance.",
+      "question": "What Delta Lake operation should they use and how should they configure it?",
+      "correct_answer": "Use VACUUM operation with an appropriate retention period (e.g., 30 days) to remove old files while preserving the required time travel history for compliance.",
+      "distractors": [
+        "Use manual file deletion with custom scripts and retention policy management",
+        "Implement external storage management with automated cleanup and custom retention",
+        "Configure external archival systems with manual data lifecycle management",
+        "Use complete table reconstruction with manual data migration and optimization"
+      ]
+    },
+    {
+      "id": 79,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A data engineering team needs to efficiently process JSON strings stored in a DataFrame column, extracting nested fields into separate columns for analysis.",
+      "question": "What Spark function should they use for optimal performance?",
+      "correct_answer": "Use `from_json()` with a predefined schema to leverage Spark SQL optimizations and vectorized processing instead of custom UDFs.",
+      "distractors": [
+        "Implement custom Python UDFs with manual JSON parsing and field extraction",
+        "Use external JSON processing libraries with API-based data transformation",
+        "Configure manual string parsing with regular expressions and custom logic",
+        "Use external data transformation tools with specialized JSON handling"
+      ]
+    },
+    {
+      "id": 80,
+      "domain": "Advanced Data Engineering",
+      "scenario": "A social media company processes user interaction data and needs to understand how Adaptive Query Execution (AQE) can improve their Spark job performance.",
+      "question": "What optimization does AQE provide for their large-scale data processing?",
+      "correct_answer": "AQE dynamically optimizes query plans at runtime based on actual data statistics, including partition coalescing and join strategy changes for better performance.",
+      "distractors": [
+        "AQE provides compile-time optimization with static analysis and predefined query plans",
+        "AQE implements custom resource allocation with manual cluster scaling and optimization",
+        "AQE provides external query optimization with specialized hardware acceleration",
+        "AQE implements manual query rewriting with rule-based optimization and custom logic"
+      ]
+    },
+    {
+      "id": 81,
+      "domain": "Data Quality & Testing",
+      "scenario": "A pharmaceutical company needs to validate that all clinical trial data meets FDA requirements before processing. They want to implement data quality checks outside of Lakeflow Declarative Pipelines.",
+      "question": "What approach should they use for data validation in their Delta tables?",
+      "correct_answer": "Use Delta table constraints with `ALTER TABLE ADD CONSTRAINT CHECK` statements to enforce FDA compliance rules and reject invalid data at write time.",
+      "distractors": [
+        "Implement external validation services with API-based data quality checking",
+        "Use manual data inspection with custom validation scripts and approval workflows",
+        "Configure external compliance tools with specialized pharmaceutical validation rules",
+        "Use application-level validation with custom business logic and manual checks"
+      ]
+    },
+    {
+      "id": 82,
+      "domain": "Data Quality & Testing",
+      "scenario": "A data engineering team wants to implement automated testing for their Databricks notebooks as part of their CI/CD pipeline to ensure data transformations work correctly.",
+      "question": "What testing approach should they implement?",
+      "correct_answer": "Use Databricks Asset Bundles with pytest for automated testing, run notebooks via Jobs API in test environments, and validate outputs against expected results.",
+      "distractors": [
+        "Use manual testing with human validation and periodic quality checks",
+        "Implement external testing frameworks with custom Databricks integration",
+        "Configure manual validation procedures with approval workflows and documentation",
+        "Use external testing services with API-based validation and custom integration"
+      ]
+    },
+    {
+      "id": 83,
+      "domain": "Data Quality & Testing",
+      "scenario": "A logistics company notices that their shipment tracking data occasionally has schema changes when new tracking providers are added, causing pipeline failures.",
+      "question": "How should they handle unexpected schema changes (schema drift) in their data processing?",
+      "correct_answer": "Use Auto Loader's schema evolution capabilities with monitoring and alerting to detect schema changes, and implement graceful degradation strategies for new fields.",
+      "distractors": [
+        "Implement strict schema enforcement with rejection of any non-conforming data",
+        "Use external schema management tools with manual validation and approval workflows",
+        "Configure manual schema updates with human intervention and validation procedures",
+        "Use external data preparation tools with automatic schema standardization"
+      ]
+    },
+    {
+      "id": 84,
+      "domain": "Data Quality & Testing",
+      "scenario": "A financial services company needs to monitor the freshness of their daily risk calculation data to ensure compliance with regulatory reporting deadlines.",
+      "question": "How should they implement data freshness monitoring?",
+      "correct_answer": "Use system tables to track pipeline run times and data update timestamps, implement SLA monitoring with alerts when data becomes stale.",
+      "distractors": [
+        "Use manual monitoring with scheduled checks and email notifications",
+        "Implement external monitoring tools with custom API integration and alerting",
+        "Configure manual data validation with human oversight and approval workflows",
+        "Use external compliance tools with specialized regulatory monitoring and reporting"
+      ]
+    },
+    {
+      "id": 85,
+      "domain": "Cost Optimization",
+      "scenario": "A startup is experiencing high compute costs on the Data Intelligence Platform due to clusters running continuously even when no jobs are executing.",
+      "question": "What cost optimization strategy should they implement immediately?",
+      "correct_answer": "Configure auto-termination policies on clusters to automatically shut down idle clusters, and use job clusters instead of all-purpose clusters for production workloads.",
+      "distractors": [
+        "Upgrade to premium compute tiers with better performance and cost efficiency",
+        "Use external compute services with pay-per-use pricing and manual management",
+        "Configure manual cluster management with human oversight and scheduling",
+        "Implement external cost monitoring with manual optimization and custom controls"
+      ]
+    },
+    {
+      "id": 86,
+      "domain": "Cost Optimization",
+      "scenario": "A retail company runs batch processing jobs with varying workloads throughout the day. They want to minimize costs while maintaining performance for time-sensitive operations.",
+      "question": "What compute strategy should they implement for cost optimization?",
+      "correct_answer": "Use spot instances for fault-tolerant batch workloads and on-demand instances for time-sensitive operations, with appropriate auto-scaling configuration.",
+      "distractors": [
+        "Use dedicated high-performance instances for all workloads with manual scheduling",
+        "Implement external compute services with specialized pricing and custom management",
+        "Configure manual resource allocation with human oversight and cost tracking",
+        "Use premium compute tiers exclusively with automatic scaling and optimization"
+      ]
+    },
+    {
+      "id": 87,
+      "domain": "Cost Optimization",
+      "scenario": "A data analytics team runs the same complex queries multiple times throughout the day, causing high compute costs due to repeated processing of the same data.",
+      "question": "What cost optimization feature should they leverage?",
+      "correct_answer": "Enable query result caching in Databricks SQL to reuse results from identical queries and reduce compute costs for repeated analytical workloads.",
+      "distractors": [
+        "Implement external caching systems with manual cache management and optimization",
+        "Use manual query optimization with custom performance tuning and cost tracking",
+        "Configure external analytics services with specialized pricing and custom optimization",
+        "Use manual data preprocessing with custom optimization and cost control"
+      ]
+    },
+    {
+      "id": 88,
+      "domain": "Cost Optimization",
+      "scenario": "A data engineering manager needs to understand which teams and projects are consuming the most compute resources to allocate costs appropriately.",
+      "question": "What Databricks feature should they use for cost allocation and monitoring?",
+      "correct_answer": "Use system tables like `system.billing.usage` to analyze compute consumption by workspace, cluster, and user for detailed cost allocation and chargeback.",
+      "distractors": [
+        "Implement external cost tracking tools with manual data collection and analysis",
+        "Use manual cost monitoring with spreadsheet-based tracking and allocation",
+        "Configure external billing systems with custom Databricks integration and reporting",
+        "Use manual resource monitoring with custom analysis and cost calculation"
+      ]
+    },
+    {
+      "id": 89,
+      "domain": "Troubleshooting & Debugging",
+      "scenario": "A data engineer's Spark job fails with 'Task not serializable' error when trying to use a complex object within a transformation function.",
+      "question": "What is the cause of this error and how should they fix it?",
+      "correct_answer": "The error occurs because the object cannot be serialized for distribution to executors; refactor the code to avoid referencing non-serializable objects in transformations.",
+      "distractors": [
+        "The error indicates insufficient memory; increase cluster memory allocation and optimization",
+        "The error suggests network connectivity issues; check cluster configuration and connectivity",
+        "The error indicates data corruption; validate input data and implement error handling",
+        "The error suggests permission issues; verify access controls and user permissions"
+      ]
+    },
+    {
+      "id": 90,
+      "domain": "Troubleshooting & Debugging",
+      "scenario": "A production job that normally completes in 30 minutes is now taking over 2 hours to finish. The data volume hasn't significantly increased.",
+      "question": "What diagnostic steps should they take to identify the performance issue?",
+      "correct_answer": "Check the Spark UI for task distribution and timing, look for data skew or resource contention, and analyze cluster metrics to identify bottlenecks.",
+      "distractors": [
+        "Immediately increase cluster size and memory allocation without investigation",
+        "Restart the cluster and rerun the job with manual monitoring",
+        "Switch to external processing systems with specialized performance optimization",
+        "Implement manual optimization with custom performance tuning and analysis"
+      ]
+    },
+    {
+      "id": 91,
+      "domain": "Troubleshooting & Debugging",
+      "scenario": "A streaming job processes IoT sensor data but occasionally misses processing some files that arrive during high-volume periods, causing data gaps in the output.",
+      "question": "What streaming configuration should they investigate and adjust?",
+      "correct_answer": "Check and adjust `maxFilesPerTrigger` and `maxBytesPerTrigger` settings to ensure the streaming job can handle peak data volumes without falling behind.",
+      "distractors": [
+        "Increase watermark delays to allow more time for file processing",
+        "Switch to batch processing with scheduled intervals and manual file tracking",
+        "Implement external streaming platforms with specialized high-volume processing capabilities",
+        "Use manual file monitoring with custom processing and validation workflows"
+      ]
+    },
+    {
+      "id": 92,
+      "domain": "Troubleshooting & Debugging",
+      "scenario": "A data pipeline fails intermittently with connection timeout errors when reading from an external database during peak business hours.",
+      "question": "What resilience pattern should they implement to handle these transient failures?",
+      "correct_answer": "Implement retry logic with exponential backoff and circuit breaker patterns to handle temporary connectivity issues gracefully.",
+      "distractors": [
+        "Increase connection timeout values and use permanent high-performance connections",
+        "Switch to manual data extraction with scheduled maintenance windows",
+        "Implement external connection pooling with specialized database optimization",
+        "Use manual error handling with human intervention and custom recovery procedures"
+      ]
+    },
+    {
+      "id": 93,
+      "domain": "Modern Data Stack Integration",
+      "scenario": "A business intelligence team wants to connect their existing Tableau dashboards to Delta tables in the Data Intelligence Platform for real-time analytics.",
+      "question": "What connection method should they use for optimal performance?",
+      "correct_answer": "Use Databricks SQL warehouses with JDBC/ODBC connections to provide optimized access for BI tools like Tableau with serverless compute.",
+      "distractors": [
+        "Export data to external databases and connect Tableau to those systems",
+        "Use custom API integration with manual data export and dashboard updates",
+        "Implement external data connectors with specialized BI optimization",
+        "Use manual data export with scheduled updates and file-based connections"
+      ]
+    },
+    {
+      "id": 94,
+      "domain": "Modern Data Stack Integration",
+      "scenario": "A development team wants to use their local PyCharm IDE to develop and debug Spark code while executing it on Data Intelligence Platform clusters.",
+      "question": "What Databricks feature enables this local development workflow?",
+      "correct_answer": "Use Databricks Connect to enable local IDE development with remote cluster execution, maintaining debugging capabilities while leveraging cluster compute.",
+      "distractors": [
+        "Use notebook export/import with manual synchronization between local and remote environments",
+        "Implement custom API integration with manual code deployment and execution",
+        "Use external development environments with specialized Databricks integration",
+        "Configure manual code deployment with custom synchronization and version control"
+      ]
+    },
+    {
+      "id": 95,
+      "domain": "Modern Data Stack Integration",
+      "scenario": "A data engineering team needs to process real-time events from Apache Kafka and store them in Delta tables for both streaming and batch analytics.",
+      "question": "How should they integrate Kafka with the Data Intelligence Platform?",
+      "correct_answer": "Use Structured Streaming with Kafka source configuration, handle serialization/deserialization, and write to Delta tables for unified batch and streaming access.",
+      "distractors": [
+        "Use external stream processing tools with manual integration and custom connectors",
+        "Implement custom Kafka consumers with manual data transformation and loading",
+        "Use external messaging platforms with specialized Databricks integration",
+        "Configure manual data extraction with scheduled polling and batch processing"
+      ]
+    },
+    {
+      "id": 96,
+      "domain": "Modern Data Stack Integration",
+      "scenario": "A data science team wants to use dbt for their analytics transformations while leveraging Databricks compute for execution.",
+      "question": "How can they integrate dbt with the Data Intelligence Platform?",
+      "correct_answer": "Configure dbt to run SQL transformations on Databricks SQL warehouses, enabling analytics engineering workflows with version control and testing.",
+      "distractors": [
+        "Use external transformation tools with manual integration and custom workflows",
+        "Implement custom SQL execution with manual transformation logic and version control",
+        "Use external analytics platforms with specialized dbt integration and processing",
+        "Configure manual transformation workflows with custom SQL execution and management"
+      ]
+    },
+    {
+      "id": 97,
+      "domain": "Security & Compliance",
+      "scenario": "A financial institution needs to ensure that their Databricks workspace can only be accessed from their corporate network and approved VPN connections.",
+      "question": "What security feature should they configure to restrict network access?",
+      "correct_answer": "Configure IP Access Lists to restrict workspace access to specific IP addresses or ranges, providing network-level security controls.",
+      "distractors": [
+        "Use application-level authentication with custom network validation and monitoring",
+        "Implement external network security tools with custom Databricks integration",
+        "Configure manual access controls with human approval and validation procedures",
+        "Use external VPN services with specialized Databricks security integration"
+      ]
+    },
+    {
+      "id": 98,
+      "domain": "Security & Compliance",
+      "scenario": "A healthcare organization needs to ensure that patient data is encrypted both when stored in Delta tables and when transmitted between Databricks components.",
+      "question": "What encryption controls should they implement?",
+      "correct_answer": "Configure customer-managed encryption keys for data at rest, ensure TLS for data in transit, and implement encryption for Delta tables and notebooks.",
+      "distractors": [
+        "Use application-level encryption with custom key management and manual validation",
+        "Implement external encryption services with specialized healthcare compliance features",
+        "Configure manual encryption procedures with human oversight and validation workflows",
+        "Use external security platforms with automated encryption and custom integration"
+      ]
+    },
+    {
+      "id": 99,
+      "domain": "Security & Compliance",
+      "scenario": "A government agency needs to implement automated user provisioning and deprovisioning based on their existing Active Directory groups and roles.",
+      "question": "What identity integration approach should they use?",
+      "correct_answer": "Configure SCIM provisioning to automatically sync group memberships from Active Directory and map groups to Databricks workspace roles.",
+      "distractors": [
+        "Use manual user provisioning with custom validation and approval workflows",
+        "Implement external identity management with specialized government compliance features",
+        "Configure custom API integration with manual user synchronization and management",
+        "Use external authentication services with manual group mapping and role assignment"
+      ]
+    },
+    {
+      "id": 100,
+      "domain": "Best Practices",
+      "scenario": "A data engineering team is establishing naming conventions for their Unity Catalog objects across multiple environments (dev, staging, production) and business units.",
+      "question": "What naming convention strategy should they implement for maintainability?",
+      "correct_answer": "Use descriptive, consistent names with environment prefixes (dev/staging/prod), avoid special characters, and follow organizational standards with snake_case or camelCase consistently.",
+      "distractors": [
+        "Use random UUID-based naming with automated generation and external registry management",
+        "Implement timestamp-based naming with manual tracking and custom organization systems",
+        "Use external naming standards with automated validation and compliance checking",
+        "Configure manual naming procedures with human approval and validation workflows"
+      ]
+    }
+  ]
+}

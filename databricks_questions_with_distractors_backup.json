@@ -1,0 +1,2614 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is the Databricks Data Intelligence Platform paradigm in one sentence?",
+      "correct_answer": "The Databricks Data Intelligence Platform unifies data lakes and data warehouses with AI-driven capabilities, combining open storage formats (like Delta Lake) with ACID transactions, schema enforcement, and BI-friendly semantics for scalable analytics, ML, and generative AI workloads.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/lakehouse/index.html"
+    },
+    {
+      "id": 2,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "Name one primary benefit of Delta Lake over plain Parquet files.",
+      "correct_answer": "ACID transactions and a transaction log for consistent reads/writes and time travel capabilities.",
+      "distractors": [
+        "Schema-on-read capabilities and automatic data compression for better storage efficiency",
+        "Built-in machine learning model versioning and experiment tracking for reproducible results",
+        "Real-time stream processing with exactly-once delivery guarantees and low-latency ingestion",
+        "Automatic data partitioning based on query patterns and intelligent query routing",
+        "Native support for graph analytics and complex relationship queries across datasets",
+        "Columnar compression and predicate pushdown optimization for improved query performance"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/index.html"
+    },
+    {
+      "id": 3,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is Unity Catalog used for at a high level?",
+      "correct_answer": "Centralized data governance across all workspaces: cataloging, fine-grained access control, data lineage, auditing, and secure data sharing with external organizations.",
+      "distractors": [
+        "Centralized compute management across all clusters with automatic scaling and resource allocation",
+        "A distributed caching layer that stores frequently accessed data in cluster memory for faster queries",
+        "An orchestration service for scheduling and managing ETL pipelines across multiple workspaces",
+        "A machine learning platform for training and deploying models with automated feature engineering",
+        "A real-time streaming engine for processing high-velocity data with sub-second latency guarantees",
+        "A data versioning system that tracks schema changes and maintains backward compatibility automatically"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/index.html"
+    },
+    {
+      "id": 4,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is Databricks Workspace (brief)?",
+      "correct_answer": "An interactive development environment within the Data Intelligence Platform, hosting notebooks, dashboards, jobs, and collaborative tools for data engineering, analytics, and ML.",
+      "distractors": [
+        "A distributed file system that provides POSIX-compliant access to cloud storage with caching",
+        "A container registry for storing and versioning custom Docker images used in data pipelines",
+        "A message broker that enables asynchronous communication between different data processing services",
+        "A distributed compute scheduler that optimizes resource allocation across multiple clusters",
+        "A data catalog service that automatically discovers and classifies sensitive data for compliance",
+        "A stream processing framework that handles complex event processing with stateful operations"
+      ],
+      "reference": "https://docs.databricks.com/en/workspace/index.html"
+    },
+    {
+      "id": 5,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What component enables model and experiment tracking in Databricks?",
+      "correct_answer": "MLflow (integrated into Databricks for experiment tracking, model registry, and model serving).",
+      "distractors": [
+        "Delta Lake's time travel feature for versioning data and rollback capabilities",
+        "Unity Catalog's data lineage tracking for model governance and compliance",
+        "Databricks Feature Store for managing and serving ML features in production",
+        "Spark's built-in ML library (MLlib) for distributed machine learning algorithms",
+        "Databricks Jobs for scheduling and orchestrating ML workflow executions",
+        "Auto ML for automated model selection and hyperparameter tuning processes"
+      ],
+      "reference": "https://docs.databricks.com/en/mlflow/index.html"
+    },
+    {
+      "id": 6,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is a Databricks cluster?",
+      "correct_answer": "A managed Spark compute resource (set of VMs) where notebooks and jobs execute Spark workloads, with options for all-purpose or job-specific clusters.",
+      "distractors": [
+        "A distributed storage system that replicates data across multiple availability zones for high availability",
+        "A serverless compute environment that automatically provisions resources based on query complexity",
+        "A container orchestration platform for deploying and scaling microservices-based data applications",
+        "A message queuing system for reliable communication between distributed data processing components",
+        "A shared metadata catalog that maintains schema definitions and data lineage across workspaces",
+        "A load balancing service that distributes incoming requests across multiple processing nodes"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/index.html"
+    },
+    {
+      "id": 7,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is the purpose of Databricks Jobs (short)?",
+      "correct_answer": "To schedule and orchestrate production workloads, running notebooks, JARs, Python scripts, or DLT pipelines with dependency management.",
+      "distractors": [
+        "To manage Lakeflow (DLT) pipeline configurations and streaming table definitions",
+        "To provision and configure compute clusters for interactive notebook development",
+        "To create and manage Unity Catalog schemas, tables, and access permissions",
+        "To serve ML models in production with real-time inference endpoints",
+        "To execute ad-hoc SQL queries against Delta Lake tables in Databricks SQL warehouses",
+        "To monitor data quality expectations and pipeline performance metrics"
+      ],
+      "reference": "https://docs.databricks.com/en/jobs/index.html"
+    },
+    {
+      "id": 8,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is Unity Catalog's relationship to workspaces?",
+      "correct_answer": "Unity Catalog provides centralized governance across multiple workspaces, with metastores that can be shared or workspace-specific, enabling consistent access control and metadata management.",
+      "distractors": [
+        "Centralized compute management across all clusters with automatic scaling and resource allocation",
+        "A distributed caching layer that stores frequently accessed data in cluster memory for faster queries",
+        "An orchestration service for scheduling and managing ETL pipelines across multiple workspaces",
+        "A machine learning platform for training and deploying models with automated feature engineering",
+        "A real-time streaming engine for processing high-velocity data with sub-second latency guarantees",
+        "A data versioning system that tracks schema changes and maintains backward compatibility automatically"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/index.html"
+    },
+    {
+      "id": 9,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "Briefly: what is Databricks SQL?",
+      "correct_answer": "A SQL-native experience for executing queries against Delta tables with serverless or classic SQL warehouses, optimized for BI and analytics workloads.",
+      "distractors": [
+        "A Spark SQL interface that runs queries on all-purpose clusters with notebook-based development",
+        "A dedicated OLTP database service for transactional workloads with ACID compliance",
+        "A specialized query engine for Unity Catalog metadata and governance operations",
+        "A streaming SQL processor for real-time analytics on Kafka and Delta Lake streams",
+        "A distributed SQL compiler that optimizes Spark jobs for batch processing workloads",
+        "A federated query service that joins data across multiple cloud storage systems"
+      ],
+      "reference": "https://docs.databricks.com/en/sql/index.html"
+    },
+    {
+      "id": 10,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is Delta Time Travel used for?",
+      "correct_answer": "To query previous versions of a Delta table using version number or timestamp for audit, rollback, or reproducing results.",
+      "distractors": [
+        "Schema-on-read capabilities and automatic data compression for better storage efficiency",
+        "Built-in machine learning model versioning and experiment tracking for reproducible results",
+        "Real-time stream processing with exactly-once delivery guarantees and low-latency ingestion",
+        "Automatic data partitioning based on query patterns and intelligent query routing",
+        "Native support for graph analytics and complex relationship queries across datasets",
+        "Columnar compression and predicate pushdown optimization for improved query performance"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/time-travel.html"
+    },
+    {
+      "id": 11,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "Name one way Databricks ensures reproducible compute environments.",
+      "correct_answer": "Databricks Runtime versions, cluster policies, and Databricks Asset Bundles ensure reproducible environments across deployments.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/admin/clusters/policies.html"
+    },
+    {
+      "id": 12,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is the basic unit of compute isolation for interactive users?",
+      "correct_answer": "A workspace cluster (all-purpose cluster) that isolates user sessions and provides dedicated compute resources.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/index.html"
+    },
+    {
+      "id": 13,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "How does Databricks expose REST APIs for automation?",
+      "correct_answer": "Databricks provides REST APIs for clusters, jobs, workspace, Unity Catalog, and pipelines for automation and CI/CD integration.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/api/index.html"
+    },
+    {
+      "id": 14,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is a Unity Catalog 'catalog' vs 'schema' (short)?",
+      "correct_answer": "A catalog is the top-level namespace in the three-level hierarchy (catalog.schema.table); schemas organize tables and views within a catalog.",
+      "distractors": [
+        "Centralized compute management across all clusters with automatic scaling and resource allocation",
+        "A distributed caching layer that stores frequently accessed data in cluster memory for faster queries",
+        "An orchestration service for scheduling and managing ETL pipelines across multiple workspaces",
+        "A machine learning platform for training and deploying models with automated feature engineering",
+        "A real-time streaming engine for processing high-velocity data with sub-second latency guarantees",
+        "A data versioning system that tracks schema changes and maintains backward compatibility automatically"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/index.html"
+    },
+    {
+      "id": 15,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "Why prefer Delta tables for analytic workloads on Databricks?",
+      "correct_answer": "Delta tables provide ACID guarantees, efficient merges/updates, automatic optimization, statistics for query planning, and time travel capabilities.",
+      "distractors": [
+        "Schema-on-read capabilities and automatic data compression for better storage efficiency",
+        "Built-in machine learning model versioning and experiment tracking for reproducible results",
+        "Real-time stream processing with exactly-once delivery guarantees and low-latency ingestion",
+        "Automatic data partitioning based on query patterns and intelligent query routing",
+        "Native support for graph analytics and complex relationship queries across datasets",
+        "Columnar compression and predicate pushdown optimization for improved query performance"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/index.html"
+    },
+    {
+      "id": 16,
+      "domain": "Development & Ingestion",
+      "question": "What is Auto Loader and when do you use it?",
+      "correct_answer": "Auto Loader is part of Lakeflow Connect for scalable file ingestion, incrementally loading new files from cloud storage into Delta tables using file notification or directory listing.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/index.html"
+    },
+    {
+      "id": 17,
+      "domain": "Development & Ingestion",
+      "question": "What source does Auto Loader use to track new files?",
+      "correct_answer": "It uses cloud-native file notification services (preferred) or directory listing mechanisms with checkpoint tracking for incremental file discovery.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/index.html"
+    },
+    {
+      "id": 18,
+      "domain": "Development & Ingestion",
+      "question": "Which option controls schema inference behavior in Auto Loader?",
+      "correct_answer": "The `cloudFiles.inferColumnTypes` and `cloudFiles.schemaEvolutionMode` options control schema inference and handling of schema changes.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/options.html"
+    },
+    {
+      "id": 19,
+      "domain": "Development & Ingestion",
+      "question": "Name two file formats Auto Loader supports.",
+      "correct_answer": "JSON and Parquet (also supports CSV, Avro, ORC, XML, and binary formats).",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/index.html"
+    },
+    {
+      "id": 20,
+      "domain": "Development & Ingestion",
+      "question": "What is the main advantage of using Delta ingestion over raw files?",
+      "correct_answer": "Delta provides ACID transactions, schema enforcement, automatic optimization, and supports both batch and streaming workloads with exactly-once semantics.",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/index.html"
+    },
+    {
+      "id": 21,
+      "domain": "Development & Ingestion",
+      "question": "How do you read a Parquet file into a Spark DataFrame in Databricks (PySpark one-liner)?",
+      "correct_answer": "`df = spark.read.parquet('s3a://bucket/path')` or `spark.read.format('parquet').load(path)`.",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/dataframes-datasets/index.html"
+    },
+    {
+      "id": 22,
+      "domain": "Development & Ingestion",
+      "question": "Which Databricks tool helps connect external data sources quickly?",
+      "correct_answer": "Lakeflow Connect provides managed partner connectors for popular data sources and applications.",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/index.html"
+    },
+    {
+      "id": 23,
+      "domain": "Development & Ingestion",
+      "question": "What is idempotent ingestion and why is it important?",
+      "correct_answer": "Idempotent ingestion ensures a process can be safely re-run without duplicating or corrupting data, critical for fault tolerance and retry logic.",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/index.html"
+    },
+    {
+      "id": 24,
+      "domain": "Development & Ingestion",
+      "question": "What is schema evolution vs schema enforcement (short)?",
+      "correct_answer": "Schema evolution allows adding/changing fields over time; schema enforcement validates writes against expected schema and rejects incompatible data.",
+      "distractors": [
+        "Automatic data type inference with machine learning-based pattern recognition and validation rules",
+        "Compile-time schema validation that prevents runtime errors through static analysis of data pipelines",
+        "Schema registry integration that maintains global schema definitions across all data sources",
+        "Dynamic schema adaptation that automatically adjusts table structures based on query patterns",
+        "Version-controlled schema management with automated migration scripts for backward compatibility",
+        "AI-powered schema suggestion that recommends optimal data types based on content analysis"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/schema.html"
+    },
+    {
+      "id": 25,
+      "domain": "Development & Ingestion",
+      "question": "When should you use streaming ingestion instead of batch?",
+      "correct_answer": "When low-latency processing is required for near real-time analytics, alerting, or when data freshness SLAs are under minutes.",
+      "distractors": [
+        "Batch processing with micro-batch execution for improved throughput and reduced resource consumption",
+        "Event-driven architecture with message queues for reliable delivery and exactly-once processing semantics",
+        "Lambda architecture combining real-time and batch layers for comprehensive analytics coverage",
+        "Continuous integration pipelines that automatically deploy data transformations upon code changes",
+        "Time-series database optimization with automated indexing and data lifecycle management policies",
+        "Distributed caching layer that pre-computes aggregations for faster dashboard and report generation"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/concepts.html"
+    },
+    {
+      "id": 26,
+      "domain": "Development & Ingestion",
+      "question": "What is the `cloudFiles` source in code for Auto Loader?",
+      "correct_answer": "A Structured Streaming source using `spark.readStream.format('cloudFiles')` to continuously process new files as they arrive.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/index.html"
+    },
+    {
+      "id": 27,
+      "domain": "Development & Ingestion",
+      "question": "How do you write a DataFrame to a Delta table using Unity Catalog (one-liner)?",
+      "correct_answer": "`df.write.format('delta').mode('append').saveAsTable('catalog.schema.table')`",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/batch.html"
+    },
+    {
+      "id": 28,
+      "domain": "Development & Ingestion",
+      "question": "Name a common pattern for handling late-arriving data in streaming.",
+      "correct_answer": "Use watermarking with `withWatermark()` and event-time windows to handle late data and define acceptable lateness thresholds.",
+      "distractors": [
+        "Batch processing with micro-batch execution for improved throughput and reduced resource consumption",
+        "Event-driven architecture with message queues for reliable delivery and exactly-once processing semantics",
+        "Lambda architecture combining real-time and batch layers for comprehensive analytics coverage",
+        "Continuous integration pipelines that automatically deploy data transformations upon code changes",
+        "Time-series database optimization with automated indexing and data lifecycle management policies",
+        "Distributed caching layer that pre-computes aggregations for faster dashboard and report generation"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/concepts.html"
+    },
+    {
+      "id": 29,
+      "domain": "Development & Ingestion",
+      "question": "What is the recommended way to store secrets used by jobs/notebooks?",
+      "correct_answer": "Use Databricks Secret Scopes backed by Azure Key Vault, AWS Secrets Manager, or Databricks-managed secrets—never plaintext.",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/security/secrets/index.html"
+    },
+    {
+      "id": 30,
+      "domain": "Development & Ingestion",
+      "question": "How do you access cloud storage in Unity Catalog?",
+      "correct_answer": "Use Unity Catalog external locations with storage credentials, or Unity Catalog volumes for managed file access.",
+      "distractors": [
+        "ETL pipelines using Apache Airflow for complex workflow orchestration with dependency management",
+        "Real-time stream processing using Apache Kafka with exactly-once delivery and fault tolerance",
+        "Batch data processing using Apache Spark with automatic optimization and resource management",
+        "Data lake architecture using Apache Hudi for incremental data processing and time-travel queries",
+        "Change data capture using Debezium for real-time database synchronization and event streaming",
+        "Data validation using Great Expectations for automated data quality monitoring and alerting"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/external-locations.html"
+    },
+    {
+      "id": 31,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "What is Lakeflow Declarative Pipelines (formerly Delta Live Tables)?",
+      "correct_answer": "A declarative framework for building reliable, maintainable ETL pipelines using SQL or Python, with automatic orchestration and built-in data quality controls.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/index.html"
+    },
+    {
+      "id": 32,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "What is the difference between streaming tables and materialized views in DLT?",
+      "correct_answer": "Streaming tables process data incrementally as it arrives; materialized views are recomputed entirely when dependencies change, suited for aggregations.",
+      "distractors": [
+        "Live views process data continuously; cached tables store pre-computed results for faster query response",
+        "Dynamic tables update incrementally; static views provide point-in-time snapshots of data state",
+        "Stream processors handle real-time ingestion; batch aggregators perform scheduled data summarization",
+        "Event tables capture changes as they occur; summary tables provide rolled-up metrics and KPIs",
+        "Temporal tables maintain historical versions; current tables show only the latest data state",
+        "Change streams track data modifications; reference tables store lookup data and business rules"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/index.html"
+    },
+    {
+      "id": 33,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "How do you define data quality expectations in DLT using SQL?",
+      "correct_answer": "Use `CONSTRAINT constraint_name EXPECT (condition) ON VIOLATION [WARN|DROP ROW|FAIL UPDATE]` in table definitions.",
+      "distractors": [
+        "ASSERT, VALIDATE, and REJECT conditions with automatic retry logic for transient data quality issues",
+        "CHECK, VERIFY, and QUARANTINE rules with machine learning-based anomaly detection capabilities",
+        "MONITOR, ALERT, and ESCALATE policies with integration to external notification and ticketing systems",
+        "INSPECT, APPROVE, and ROUTE workflows with human-in-the-loop validation for critical data pipelines",
+        "SCAN, CLASSIFY, and SANITIZE operations with automatic PII detection and data masking capabilities",
+        "TEST, BENCHMARK, and OPTIMIZE procedures with performance profiling and resource utilization analysis"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/expectations.html"
+    },
+    {
+      "id": 34,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "What are the three types of expectation violations in DLT?",
+      "correct_answer": "WARN (log but keep records), DROP ROW (remove invalid records), and FAIL UPDATE (stop pipeline on violations).",
+      "distractors": [
+        "ASSERT, VALIDATE, and REJECT conditions with automatic retry logic for transient data quality issues",
+        "CHECK, VERIFY, and QUARANTINE rules with machine learning-based anomaly detection capabilities",
+        "MONITOR, ALERT, and ESCALATE policies with integration to external notification and ticketing systems",
+        "INSPECT, APPROVE, and ROUTE workflows with human-in-the-loop validation for critical data pipelines",
+        "SCAN, CLASSIFY, and SANITIZE operations with automatic PII detection and data masking capabilities",
+        "TEST, BENCHMARK, and OPTIMIZE procedures with performance profiling and resource utilization analysis"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/expectations.html"
+    },
+    {
+      "id": 35,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "How do you create a streaming live table in Python?",
+      "correct_answer": "Use `@dlt.table` decorator with `spark.readStream` for the data source, enabling continuous processing of streaming data.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/python-ref.html"
+    },
+    {
+      "id": 36,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "What is the purpose of the LIVE keyword in DLT SQL?",
+      "correct_answer": "LIVE references tables within the same DLT pipeline, enabling automatic dependency resolution and orchestration.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/sql-ref.html"
+    },
+    {
+      "id": 37,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "How do you implement Change Data Capture (CDC) in DLT?",
+      "correct_answer": "Use `APPLY CHANGES INTO` with streaming tables to handle inserts, updates, and deletes based on sequence columns or SCD Type 2.",
+      "distractors": [
+        "MERGE CHANGES FROM with transaction log replay for maintaining data consistency across environments",
+        "SYNC UPDATES INTO with conflict resolution strategies for handling concurrent modifications",
+        "REPLICATE DELTAS TO with automated schema mapping and data type conversion capabilities",
+        "STREAM MODIFICATIONS FROM with exactly-once delivery guarantees and ordered processing",
+        "CAPTURE EVENTS INTO with event sourcing patterns for maintaining complete audit trails",
+        "APPLY TRANSFORMATIONS USING with real-time data enrichment and business rule validation"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/cdc.html"
+    },
+    {
+      "id": 38,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "Where can you view data quality metrics for DLT pipelines?",
+      "correct_answer": "In the DLT pipeline UI under the Expectations tab for each dataset, showing passed, failed, and dropped record counts.",
+      "distractors": [
+        "ASSERT, VALIDATE, and REJECT conditions with automatic retry logic for transient data quality issues",
+        "CHECK, VERIFY, and QUARANTINE rules with machine learning-based anomaly detection capabilities",
+        "MONITOR, ALERT, and ESCALATE policies with integration to external notification and ticketing systems",
+        "INSPECT, APPROVE, and ROUTE workflows with human-in-the-loop validation for critical data pipelines",
+        "SCAN, CLASSIFY, and SANITIZE operations with automatic PII detection and data masking capabilities",
+        "TEST, BENCHMARK, and OPTIMIZE procedures with performance profiling and resource utilization analysis"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/observability.html"
+    },
+    {
+      "id": 39,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "What is the medallion architecture in context of DLT?",
+      "correct_answer": "A multi-layered approach using Bronze (raw), Silver (cleaned), and Gold (aggregated) tables to progressively improve data quality.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/lakehouse/medallion.html"
+    },
+    {
+      "id": 40,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "How do you configure a DLT pipeline to run continuously?",
+      "correct_answer": "Set the pipeline trigger to 'Continuous' mode, which processes data as soon as it becomes available in source tables.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/settings.html"
+    },
+    {
+      "id": 41,
+      "domain": "Unity Catalog & Governance",
+      "question": "What are the three levels in Unity Catalog's namespace hierarchy?",
+      "correct_answer": "Catalog.Schema.Table - catalogs organize data by business unit, schemas group related tables, tables store the actual data.",
+      "distractors": [
+        "Database.Collection.Document - databases organize by application, collections group by entity type, documents store records",
+        "Namespace.Bucket.Object - namespaces organize by tenant, buckets group by access pattern, objects store files",
+        "Workspace.Project.Dataset - workspaces organize by team, projects group by business function, datasets store tables",
+        "Environment.Service.Resource - environments organize by lifecycle stage, services group by application, resources store data",
+        "Domain.Subject.Entity - domains organize by business area, subjects group by data type, entities store attributes",
+        "Zone.Layer.Asset - zones organize by security level, layers group by processing stage, assets store information"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/index.html"
+    },
+    {
+      "id": 42,
+      "domain": "Unity Catalog & Governance",
+      "question": "What is a Unity Catalog external location?",
+      "correct_answer": "A Unity Catalog object that defines a cloud storage path with associated credentials, enabling secure access to external data.",
+      "distractors": [
+        "A Unity Catalog object that creates a virtual file system overlay for seamless access to multi-cloud storage",
+        "A managed connection pool that optimizes network performance when accessing remote data sources",
+        "A data federation layer that enables real-time queries across distributed storage systems without replication",
+        "A caching mechanism that stores frequently accessed external data locally for improved query performance",
+        "A metadata catalog that indexes external data sources and provides schema discovery and lineage tracking",
+        "A security proxy that enforces fine-grained access controls when connecting to external cloud storage"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/external-locations.html"
+    },
+    {
+      "id": 43,
+      "domain": "Unity Catalog & Governance",
+      "question": "What is the difference between a managed table and external table in Unity Catalog?",
+      "correct_answer": "Managed tables are fully managed by Unity Catalog including storage; external tables reference data stored in external locations you specify.",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/create-tables.html"
+    },
+    {
+      "id": 44,
+      "domain": "Unity Catalog & Governance",
+      "question": "What is a Unity Catalog volume used for?",
+      "correct_answer": "Volumes provide managed storage locations for non-tabular data like files, images, or models while maintaining Unity Catalog governance.",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/volumes.html"
+    },
+    {
+      "id": 45,
+      "domain": "Unity Catalog & Governance",
+      "question": "How do you grant SELECT permission on a table to a specific user in Unity Catalog?",
+      "correct_answer": "`GRANT SELECT ON TABLE catalog.schema.table_name TO 'user@company.com'`",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/manage-privileges/privileges.html"
+    },
+    {
+      "id": 46,
+      "domain": "Unity Catalog & Governance",
+      "question": "What is a service principal in Unity Catalog?",
+      "correct_answer": "A non-human identity used for automated access to Databricks resources, commonly used in CI/CD pipelines and job authentication.",
+      "distractors": [
+        "A human user identity with elevated privileges for administrative tasks and system maintenance operations",
+        "A federated identity from external identity providers like Active Directory or SAML-based systems",
+        "A role-based access control entity that groups users with similar permissions and responsibilities",
+        "A temporary identity token generated dynamically for short-lived authentication and authorization sessions",
+        "A machine learning model identity used for automated decision-making and intelligent data processing",
+        "A cluster identity that represents the collective permissions of all users running jobs on that cluster"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/service-principals.html"
+    },
+    {
+      "id": 47,
+      "domain": "Unity Catalog & Governance",
+      "question": "What is data lineage in Unity Catalog?",
+      "correct_answer": "Automatic tracking of data flow between tables, views, and notebooks, showing upstream and downstream dependencies for impact analysis.",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/data-lineage.html"
+    },
+    {
+      "id": 48,
+      "domain": "Unity Catalog & Governance",
+      "question": "How do you enable column-level permissions in Unity Catalog?",
+      "correct_answer": "Use `DENY SELECT` on specific columns or create views that expose only allowed columns, then grant access to the filtered view.",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/manage-privileges/column-level-privileges.html"
+    },
+    {
+      "id": 49,
+      "domain": "Unity Catalog & Governance",
+      "question": "What is Delta Sharing?",
+      "correct_answer": "An open protocol for secure data sharing across organizations and platforms without copying data, integrated with Unity Catalog.",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-sharing/index.html"
+    },
+    {
+      "id": 50,
+      "domain": "Unity Catalog & Governance",
+      "question": "How do you share data externally using Delta Sharing?",
+      "correct_answer": "Create a share using `CREATE SHARE`, add tables with `ALTER SHARE ADD TABLE`, then create a recipient for the external organization.",
+      "distractors": [
+        "Apache Atlas integration for comprehensive metadata management and data governance across hybrid environments",
+        "Apache Ranger policies for fine-grained access control with dynamic authorization and audit capabilities",
+        "Collibra data governance platform for business glossary management and data stewardship workflows",
+        "Alation data catalog for collaborative data discovery with crowdsourced annotations and quality ratings",
+        "Informatica data governance suite for enterprise-scale data privacy and compliance management",
+        "DataHub metadata platform for real-time data discovery and lineage tracking across the organization"
+      ],
+      "reference": "https://docs.databricks.com/en/data-sharing/create-share.html"
+    },
+    {
+      "id": 51,
+      "domain": "Data Processing & Transformations",
+      "question": "What is a Spark transformation vs action (short)?",
+      "correct_answer": "Transformation returns a new DataFrame (lazy evaluation); action triggers execution and returns results or writes output to storage.",
+      "distractors": [
+        "Transformation executes immediately and returns data; action defines operations but defers execution until triggered",
+        "Transformation modifies data in-place; action creates new data structures without changing original datasets",
+        "Transformation processes data locally on driver; action distributes computation across executor nodes",
+        "Transformation validates schema compatibility; action performs type conversion and data cleaning operations",
+        "Transformation optimizes query plans; action executes physical operations and materializes results to storage",
+        "Transformation handles metadata operations; action manages data persistence and checkpoint creation"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/dataframes-datasets/introduction.html"
+    },
+    {
+      "id": 52,
+      "domain": "Data Processing & Transformations",
+      "question": "What is predicate pushdown and why is it beneficial?",
+      "correct_answer": "Pushing filter conditions to the storage layer reduces I/O by only reading relevant data partitions and files, improving query performance.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 53,
+      "domain": "Data Processing & Transformations",
+      "question": "When is it appropriate to use broadcast join?",
+      "correct_answer": "When one table is small enough (typically <200MB) to fit in executor memory; broadcast it to avoid expensive shuffle operations.",
+      "distractors": [
+        "When one table has high cardinality keys that would benefit from hash-based distribution across partitions",
+        "When tables have similar sizes and require shuffle-based joins for optimal load balancing",
+        "When data is already partitioned on join keys and can leverage partition-wise joins for efficiency",
+        "When tables contain skewed data that requires salting techniques to distribute processing evenly",
+        "When join predicates are complex and require sort-merge joins for accurate result computation",
+        "When tables are stored in different formats and need format-specific optimization strategies"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 54,
+      "domain": "Data Processing & Transformations",
+      "question": "How do you persist intermediate DataFrames to avoid recomputation?",
+      "correct_answer": "Use `df.cache()` or `df.persist(StorageLevel.MEMORY_AND_DISK)` to store frequently accessed DataFrames in memory/disk.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/cache.html"
+    },
+    {
+      "id": 55,
+      "domain": "Data Processing & Transformations",
+      "question": "What does `repartition()` vs `coalesce()` do?",
+      "correct_answer": "`repartition()` performs full shuffle to change partition count; `coalesce()` reduces partitions without shuffle (more efficient for downsizing).",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/partitioning.html"
+    },
+    {
+      "id": 56,
+      "domain": "Data Processing & Transformations",
+      "question": "How to perform a windowed aggregation in Spark SQL?",
+      "correct_answer": "Use `OVER (PARTITION BY ... ORDER BY ... ROWS/RANGE BETWEEN ...)` for window functions like ROW_NUMBER, RANK, or running aggregates.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/language-manual/functions/window-functions.html"
+    },
+    {
+      "id": 57,
+      "domain": "Data Processing & Transformations",
+      "question": "What is `OPTIMIZE` on a Delta table used for?",
+      "correct_answer": "Compacts small files into larger ones and can apply Z-ordering for better data clustering, improving query performance.",
+      "distractors": [
+        "Sorts data by timestamp and creates time-based partitions for efficient range query processing",
+        "Applies columnar compression and creates bitmap indexes for fast equality and range operations",
+        "Partitions data using hash functions and distributes files across multiple storage locations evenly",
+        "Creates covering indexes on frequently queried columns and maintains statistics for query optimization",
+        "Implements row-level security by encrypting sensitive columns and creating access control metadata",
+        "Generates materialized views for common query patterns and automatically refreshes them on data changes"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/optimize.html"
+    },
+    {
+      "id": 58,
+      "domain": "Data Processing & Transformations",
+      "question": "What is Z-Ordering and when should you use it?",
+      "correct_answer": "Multi-dimensional clustering technique that collocates related data in the same files, most effective for columns with high cardinality used in filters.",
+      "distractors": [
+        "Sorts data by timestamp and creates time-based partitions for efficient range query processing",
+        "Applies columnar compression and creates bitmap indexes for fast equality and range operations",
+        "Partitions data using hash functions and distributes files across multiple storage locations evenly",
+        "Creates covering indexes on frequently queried columns and maintains statistics for query optimization",
+        "Implements row-level security by encrypting sensitive columns and creating access control metadata",
+        "Generates materialized views for common query patterns and automatically refreshes them on data changes"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/optimize.html"
+    },
+    {
+      "id": 59,
+      "domain": "Data Processing & Transformations",
+      "question": "Why avoid UDFs when possible?",
+      "correct_answer": "UDFs prevent Catalyst optimizer benefits and can be slower than built-in functions; prefer SQL functions or higher-order functions for better performance.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 60,
+      "domain": "Data Processing & Transformations",
+      "question": "What is the benefit of columnar formats for analytics?",
+      "correct_answer": "Columnar formats enable column pruning (reading only needed columns), better compression ratios, and efficient predicate pushdown.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 61,
+      "domain": "Data Processing & Transformations",
+      "question": "How does Delta handle concurrent writers?",
+      "correct_answer": "Delta uses optimistic concurrency with transaction logs to serialize writes, ensuring ACID properties and conflict detection/resolution.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/concurrency-control.html"
+    },
+    {
+      "id": 62,
+      "domain": "Data Processing & Transformations",
+      "question": "What's a narrow vs wide transformation?",
+      "correct_answer": "Narrow transformations (filter, map) don't require data shuffle; wide transformations (groupBy, join) require shuffling data across partitions.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/performance-tuning.html"
+    },
+    {
+      "id": 63,
+      "domain": "Data Processing & Transformations",
+      "question": "How can you inspect query plans to optimize Spark jobs?",
+      "correct_answer": "Use `EXPLAIN` or `df.explain(True)` to view physical execution plans and identify bottlenecks like excessive shuffles or full table scans.",
+      "distractors": [
+        "Sorts data by timestamp and creates time-based partitions for efficient range query processing",
+        "Applies columnar compression and creates bitmap indexes for fast equality and range operations",
+        "Partitions data using hash functions and distributes files across multiple storage locations evenly",
+        "Creates covering indexes on frequently queried columns and maintains statistics for query optimization",
+        "Implements row-level security by encrypting sensitive columns and creating access control metadata",
+        "Generates materialized views for common query patterns and automatically refreshes them on data changes"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/query-optimization.html"
+    },
+    {
+      "id": 64,
+      "domain": "Data Processing & Transformations",
+      "question": "What is Adaptive Query Execution (AQE) in Spark?",
+      "correct_answer": "Runtime optimization that dynamically adjusts query plans based on actual data statistics, including partition coalescing and join strategy changes.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/adaptive-query-execution.html"
+    },
+    {
+      "id": 65,
+      "domain": "Data Processing & Transformations",
+      "question": "How do you perform deduplication in Delta?",
+      "correct_answer": "Use `MERGE INTO` with row_number() window function or `df.dropDuplicates()` followed by overwrite operation to remove duplicate records.",
+      "distractors": [
+        "Apache Spark with RDD API for low-level data processing and fine-grained control over parallelism",
+        "Apache Flink with DataStream API for real-time event processing and complex event pattern matching",
+        "Apache Beam with unified programming model for portable data processing across multiple execution engines",
+        "Dask with distributed computing for scaling pandas workloads beyond single-machine memory limitations",
+        "Ray with distributed machine learning for large-scale model training and hyperparameter optimization",
+        "Polars with columnar processing for high-performance data manipulation with memory-efficient operations"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/merge.html"
+    },
+    {
+      "id": 66,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What are Databricks Asset Bundles (DAB)?",
+      "correct_answer": "A development framework for deploying and managing Databricks resources (notebooks, jobs, DLT pipelines) as code across environments using YAML configuration.",
+      "distractors": [
+        "A containerization framework for packaging data applications with dependencies into portable Docker images",
+        "A configuration management tool for defining infrastructure as code using Terraform and cloud providers",
+        "A CI/CD orchestration platform for automating testing and deployment of data engineering workflows",
+        "A dependency management system for resolving library conflicts and ensuring reproducible environments",
+        "A version control system optimized for large datasets and binary files used in machine learning projects",
+        "A service mesh framework for managing communication between microservices in distributed data architectures"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/index.html"
+    },
+    {
+      "id": 67,
+      "domain": "Productionizing Data Pipelines",
+      "question": "How do you deploy a Databricks Asset Bundle?",
+      "correct_answer": "Use `databricks bundle deploy --target <environment>` to deploy resources defined in databricks.yml to specific environments.",
+      "distractors": [
+        "A containerization framework for packaging data applications with dependencies into portable Docker images",
+        "A configuration management tool for defining infrastructure as code using Terraform and cloud providers",
+        "A CI/CD orchestration platform for automating testing and deployment of data engineering workflows",
+        "A dependency management system for resolving library conflicts and ensuring reproducible environments",
+        "A version control system optimized for large datasets and binary files used in machine learning projects",
+        "A service mesh framework for managing communication between microservices in distributed data architectures"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/deployment.html"
+    },
+    {
+      "id": 68,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What is checkpointing used for in Structured Streaming?",
+      "correct_answer": "To persist stream progress and offsets, enabling fault-tolerant recovery without data loss or duplication after restarts.",
+      "distractors": [
+        "To create transaction boundaries that ensure atomic operations and maintain data consistency guarantees",
+        "To enable parallel processing by dividing streams into independent segments that can be processed concurrently",
+        "To implement circuit breakers that prevent cascading failures during high-load or error conditions",
+        "To maintain query result caches that improve performance for frequently executed streaming queries",
+        "To support schema evolution by storing metadata about data format changes and migration scripts",
+        "To enable data lineage tracking by recording transformation history and dependency relationships"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/concepts.html"
+    },
+    {
+      "id": 69,
+      "domain": "Productionizing Data Pipelines",
+      "question": "Name one way to schedule production jobs in Databricks.",
+      "correct_answer": "Use Databricks Workflows (Jobs UI) with cron expressions or trigger-based scheduling, or integrate with external orchestrators via REST API.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/jobs/index.html"
+    },
+    {
+      "id": 70,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What is an idempotent pipeline and why important?",
+      "correct_answer": "A pipeline that produces the same result when run multiple times, crucial for reliable retries and recovery from failures in production.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/index.html"
+    },
+    {
+      "id": 71,
+      "domain": "Productionizing Data Pipelines",
+      "question": "How do you monitor Databricks jobs and pipelines in production?",
+      "correct_answer": "Use Jobs UI, DLT pipeline observability, system tables for usage metrics, and integrate with external monitoring via APIs and webhooks.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/system-tables/index.html"
+    },
+    {
+      "id": 72,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What is the difference between job clusters and all-purpose clusters?",
+      "correct_answer": "Job clusters are ephemeral, created per job run for isolation and cost efficiency; all-purpose clusters are persistent for interactive development.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/clusters.html"
+    },
+    {
+      "id": 73,
+      "domain": "Productionizing Data Pipelines",
+      "question": "How do you implement CI/CD for Databricks workflows?",
+      "correct_answer": "Use Databricks Asset Bundles with Git integration, automated testing, and deployment pipelines that promote code through dev/staging/prod environments.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/ci-cd.html"
+    },
+    {
+      "id": 74,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What is serverless compute in Databricks?",
+      "correct_answer": "Automatically managed compute resources that eliminate cluster management overhead, with instant startup and automatic scaling for SQL and Python workloads.",
+      "distractors": [
+        "Container-based compute that uses Kubernetes for orchestration with automatic scaling and resource management",
+        "Virtual machine provisioning that creates dedicated instances with custom configurations for each workload",
+        "Microservices architecture that deploys functions as independent services with API gateway integration",
+        "Edge computing platform that executes code closer to data sources for reduced latency and bandwidth",
+        "Batch processing system that queues jobs for execution during off-peak hours for cost optimization",
+        "Stream processing engine that handles real-time data with persistent compute resources and stateful operations"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/serverless.html"
+    },
+    {
+      "id": 75,
+      "domain": "Productionizing Data Pipelines",
+      "question": "How to handle job dependencies in Databricks Workflows?",
+      "correct_answer": "Define task dependencies using the 'depends_on' field in job configuration, creating DAGs where downstream tasks wait for upstream completion.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/workflows/index.html"
+    },
+    {
+      "id": 76,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What is the recommended approach for error handling in production pipelines?",
+      "correct_answer": "Implement retry policies, dead letter queues for failed records, alerting on failures, and use DLT expectations to handle data quality issues gracefully.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/jobs/index.html"
+    },
+    {
+      "id": 77,
+      "domain": "Productionizing Data Pipelines",
+      "question": "How do you manage secrets in production Databricks jobs?",
+      "correct_answer": "Use Secret Scopes backed by cloud key management services (Azure Key Vault, AWS Secrets Manager) and reference them with dbutils.secrets.get().",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/security/secrets/index.html"
+    },
+    {
+      "id": 78,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What is Lakehouse Federation?",
+      "correct_answer": "The ability to query data across multiple systems (PostgreSQL, MySQL, Snowflake) directly from Databricks without data movement or replication.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/query-federation/index.html"
+    },
+    {
+      "id": 79,
+      "domain": "Productionizing Data Pipelines",
+      "question": "How do you implement blue-green deployment for Databricks pipelines?",
+      "correct_answer": "Use Databricks Asset Bundles with separate target environments, deploy to staging first, validate, then promote to production with minimal downtime.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/deployment.html"
+    },
+    {
+      "id": 80,
+      "domain": "Productionizing Data Pipelines",
+      "question": "What are Databricks system tables used for?",
+      "correct_answer": "Built-in tables that provide observability data about workspace usage, job runs, cluster performance, and billing information for monitoring and optimization.",
+      "distractors": [
+        "Apache Airflow with custom operators for complex dependency management and workflow orchestration",
+        "Jenkins pipelines with build agents for continuous integration and automated testing of data code",
+        "GitLab CI/CD with Docker runners for containerized deployment and environment consistency",
+        "Kubernetes CronJobs with resource limits for scheduled batch processing and resource optimization",
+        "Argo Workflows with DAG templates for cloud-native workflow execution and parallel processing",
+        "Prefect with task runners for modern data engineering with automatic retry and failure handling"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/system-tables/index.html"
+    },
+    {
+      "id": 81,
+      "domain": "Advanced Data Engineering",
+      "question": "What is partition pruning and why is it useful?",
+      "correct_answer": "Skipping irrelevant partitions during query execution based on filter predicates, reducing I/O and improving query performance significantly.",
+      "distractors": [
+        "Eliminating unused columns during query execution to reduce memory footprint and network transfer costs",
+        "Removing duplicate records automatically during data ingestion to maintain data quality and storage efficiency",
+        "Filtering out expired data based on time-to-live policies to comply with retention requirements",
+        "Excluding corrupted files from processing pipelines to prevent downstream errors and data quality issues",
+        "Bypassing empty partitions during table scans to improve query response time and resource utilization",
+        "Omitting low-cardinality dimensions from join operations to reduce computational complexity and memory usage"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/partitioning.html"
+    },
+    {
+      "id": 82,
+      "domain": "Advanced Data Engineering",
+      "question": "When is `cache()` counterproductive?",
+      "correct_answer": "When cached data exceeds cluster memory, is used infrequently, or causes memory pressure leading to garbage collection issues.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/cache.html"
+    },
+    {
+      "id": 83,
+      "domain": "Advanced Data Engineering",
+      "question": "How do you join three large tables efficiently?",
+      "correct_answer": "Use appropriate join order (smallest table first), ensure proper partitioning, consider bucketing, and leverage broadcast for small dimensions.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 84,
+      "domain": "Advanced Data Engineering",
+      "question": "What is the cost-based optimizer's role?",
+      "correct_answer": "Uses table statistics to estimate query costs and choose optimal execution plans, including join strategies and operator order.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 85,
+      "domain": "Advanced Data Engineering",
+      "question": "How does Delta support streaming and batch unification?",
+      "correct_answer": "Delta's transaction log enables the same table to be read/written by both streaming and batch workloads safely with ACID guarantees.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/index.html"
+    },
+    {
+      "id": 86,
+      "domain": "Advanced Data Engineering",
+      "question": "What is `VACUUM` in Delta Lake?",
+      "correct_answer": "Removes old, unreferenced files to reclaim storage space; requires careful retention period management to preserve time travel history.",
+      "distractors": [
+        "Compacts transaction log files to improve metadata query performance and reduce storage overhead",
+        "Rebuilds table statistics and indexes after major data modifications to maintain query optimizer accuracy",
+        "Archives historical data to cold storage while maintaining accessibility through automated data tiering",
+        "Defragments data files to eliminate gaps and improve sequential read performance for analytics workloads",
+        "Purges temporary files and cached results to free up cluster storage and prevent disk space issues",
+        "Optimizes column layouts and applies advanced compression to reduce storage costs and improve I/O"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/vacuum.html"
+    },
+    {
+      "id": 87,
+      "domain": "Advanced Data Engineering",
+      "question": "How do you handle large joins with data skew?",
+      "correct_answer": "Apply salting (adding random prefix/suffix to keys), use AQE skew join optimization, or repartition on different columns to distribute load evenly.",
+      "distractors": [
+        "Use bucketing with consistent hash functions to ensure even distribution across storage partitions",
+        "Implement range partitioning based on statistical analysis of key value distribution patterns",
+        "Apply compression techniques that reduce hot partition sizes while maintaining query performance",
+        "Use materialized views to pre-aggregate skewed data and serve queries from summarized results",
+        "Implement bloom filters to reduce unnecessary data access for queries with selective predicates",
+        "Apply data tiering strategies that move frequently accessed skewed data to faster storage systems"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/skew-join.html"
+    },
+    {
+      "id": 88,
+      "domain": "Advanced Data Engineering",
+      "question": "How to convert JSON strings in a column to nested columns efficiently?",
+      "correct_answer": "Use `from_json()` with predefined schema instead of UDFs to leverage Spark SQL optimizations and vectorized processing.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/semi-structured.html"
+    },
+    {
+      "id": 89,
+      "domain": "Advanced Data Engineering",
+      "question": "What is liquid clustering in Delta Lake?",
+      "correct_answer": "An auto-optimization technique that replaces traditional partitioning with dynamic clustering, automatically organizing data for better query performance.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/clustering.html"
+    },
+    {
+      "id": 90,
+      "domain": "Advanced Data Engineering",
+      "question": "How do you implement slowly changing dimensions (SCD) Type 2 in Delta?",
+      "correct_answer": "Use `MERGE INTO` with versioning columns (effective_date, end_date, is_current) or DLT's `APPLY CHANGES INTO` for automated SCD handling.",
+      "distractors": [
+        "Apache Iceberg with time travel capabilities for schema evolution and hidden partitioning optimization",
+        "Apache Hudi with record-level updates for incremental data processing and near real-time analytics",
+        "Apache Druid with columnar storage for high-performance OLAP queries and real-time data ingestion",
+        "ClickHouse with vectorized execution for ultra-fast analytical queries on compressed columnar data",
+        "Apache Pinot with inverted indexes for low-latency analytical queries on real-time and batch data",
+        "Apache Kudu with mutable storage for fast analytics on rapidly changing data with strong consistency"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/merge.html"
+    },
+    {
+      "id": 91,
+      "domain": "Data Quality & Testing",
+      "question": "How do you implement data quality checks outside of DLT?",
+      "correct_answer": "Use Delta table constraints (`ALTER TABLE ADD CONSTRAINT`), Great Expectations, or custom validation functions with exception handling.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/constraints.html"
+    },
+    {
+      "id": 92,
+      "domain": "Data Quality & Testing",
+      "question": "What are Delta table constraints and when to use them?",
+      "correct_answer": "CHECK constraints that enforce data integrity rules on writes (e.g., NOT NULL, value ranges), preventing invalid data from being stored.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/constraints.html"
+    },
+    {
+      "id": 93,
+      "domain": "Data Quality & Testing",
+      "question": "How do you test Databricks notebooks in CI/CD?",
+      "correct_answer": "Use Databricks Asset Bundles with pytest, run notebooks via Jobs API in test environments, and validate outputs against expected results.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/ci-cd.html"
+    },
+    {
+      "id": 94,
+      "domain": "Data Quality & Testing",
+      "question": "What is data lineage and how does Unity Catalog provide it?",
+      "correct_answer": "Automatic tracking of data dependencies and transformations across tables, views, and notebooks, accessible via Unity Catalog UI and system tables.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/data-lineage.html"
+    },
+    {
+      "id": 95,
+      "domain": "Data Quality & Testing",
+      "question": "How do you monitor data freshness and quality metrics?",
+      "correct_answer": "Use system tables to track pipeline run times, implement SLA monitoring, and set up alerts on data quality metrics and update frequencies.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/system-tables/index.html"
+    },
+    {
+      "id": 96,
+      "domain": "Data Quality & Testing",
+      "question": "What is schema drift and how do you handle it?",
+      "correct_answer": "Unexpected changes in data schema over time; handle with Auto Loader's schema evolution, monitoring, and graceful degradation strategies.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/schema.html"
+    },
+    {
+      "id": 97,
+      "domain": "Data Quality & Testing",
+      "question": "How do you implement data validation in streaming pipelines?",
+      "correct_answer": "Use DLT expectations for streaming tables, implement custom validation with forEachBatch, or use structured streaming's built-in error handling.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/production.html"
+    },
+    {
+      "id": 98,
+      "domain": "Data Quality & Testing",
+      "question": "What is the difference between WARN, DROP ROW, and FAIL UPDATE in DLT expectations?",
+      "correct_answer": "WARN logs violations but keeps data; DROP ROW removes invalid records; FAIL UPDATE stops the pipeline completely on any violation.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/expectations.html"
+    },
+    {
+      "id": 99,
+      "domain": "Data Quality & Testing",
+      "question": "How do you track data quality metrics over time?",
+      "correct_answer": "Store DLT expectation metrics in tables, use system tables for pipeline observability, and create dashboards to visualize trends and anomalies.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/observability.html"
+    },
+    {
+      "id": 100,
+      "domain": "Data Quality & Testing",
+      "question": "What is the purpose of audit logs in Databricks?",
+      "correct_answer": "Track user actions, data access patterns, and administrative changes for compliance, security monitoring, and troubleshooting purposes.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/account-settings/audit-logs.html"
+    },
+    {
+      "id": 101,
+      "domain": "Performance Optimization",
+      "question": "What is Photon and when should you use it?",
+      "correct_answer": "Databricks' native vectorized query engine that accelerates SQL and DataFrame operations, especially beneficial for CPU-intensive analytical workloads.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/photon.html"
+    },
+    {
+      "id": 102,
+      "domain": "Performance Optimization",
+      "question": "How do you optimize small file problems in Delta Lake?",
+      "correct_answer": "Run `OPTIMIZE` regularly, configure Auto Optimize on tables, use appropriate trigger intervals, and consider file size targets (128MB-1GB).",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/optimize.html"
+    },
+    {
+      "id": 103,
+      "domain": "Performance Optimization",
+      "question": "What is Delta Cache and how does it work?",
+      "correct_answer": "An automatic local SSD cache on cluster nodes that stores frequently accessed data, providing faster access than cloud storage.",
+      "distractors": [
+        "Use df.checkpoint() to create fault-tolerant snapshots that survive cluster restarts and driver failures",
+        "Use df.materialize() to pre-compute expensive operations and store results in distributed memory",
+        "Use df.memoize() to enable automatic result caching based on input parameters and query patterns",
+        "Use df.buffer() to create temporary storage pools that optimize memory allocation for iterative algorithms",
+        "Use df.freeze() to create immutable copies that prevent accidental modifications during processing",
+        "Use df.snapshot() to capture point-in-time data states for consistent reads across long-running operations"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/disk-cache.html"
+    },
+    {
+      "id": 104,
+      "domain": "Performance Optimization",
+      "question": "When should you use bloom filters in Delta Lake?",
+      "correct_answer": "For high-cardinality columns frequently used in point lookups or selective filters, reducing false positive reads from data files.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/bloom-filters.html"
+    },
+    {
+      "id": 105,
+      "domain": "Performance Optimization",
+      "question": "How do you tune Spark SQL for better performance?",
+      "correct_answer": "Enable AQE, use appropriate join strategies, optimize partition sizes, leverage column statistics, and avoid unnecessary shuffles.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 106,
+      "domain": "Performance Optimization",
+      "question": "What is the optimal partition size for Spark workloads?",
+      "correct_answer": "Target 128MB-1GB per partition for good parallelism without excessive task overhead, adjustable based on cluster size and workload characteristics.",
+      "distractors": [
+        "repartition() preserves data locality; coalesce() performs global redistribution across all executor nodes",
+        "repartition() uses hash partitioning; coalesce() uses range partitioning based on column value distribution",
+        "repartition() increases parallelism only; coalesce() can both increase and decrease partition counts efficiently",
+        "repartition() triggers immediate evaluation; coalesce() defers execution until an action is called",
+        "repartition() balances data evenly; coalesce() may create skewed partitions but avoids network overhead",
+        "repartition() requires sort operations; coalesce() maintains original data ordering within partitions"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/partitioning.html"
+    },
+    {
+      "id": 107,
+      "domain": "Performance Optimization",
+      "question": "How do you reduce shuffle operations in Spark?",
+      "correct_answer": "Use bucketing for joins, pre-partition data appropriately, leverage broadcast joins for small tables, and filter early in transformations.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/index.html"
+    },
+    {
+      "id": 108,
+      "domain": "Performance Optimization",
+      "question": "What is columnar caching and when to use it?",
+      "correct_answer": "In-memory caching that stores data in columnar format, most effective for repeatedly accessed datasets with selective column access patterns.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/cache.html"
+    },
+    {
+      "id": 109,
+      "domain": "Performance Optimization",
+      "question": "How do you monitor and troubleshoot slow queries?",
+      "correct_answer": "Use Query History, Spark UI, query profiles, and execution plans to identify bottlenecks like data skew, expensive joins, or inefficient scans.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/optimizations/query-optimization.html"
+    },
+    {
+      "id": 110,
+      "domain": "Performance Optimization",
+      "question": "What is the impact of using many small files vs few large files?",
+      "correct_answer": "Many small files increase metadata overhead and reduce query performance; few large files improve scan efficiency but may reduce parallelism.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/best-practices.html"
+    },
+    {
+      "id": 111,
+      "domain": "Modern Data Stack Integration",
+      "question": "How do you connect Databricks to external BI tools?",
+      "correct_answer": "Use Databricks SQL warehouses with standard JDBC/ODBC connections, Partner Connect integrations, or REST APIs for custom integrations.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/integrations/bi/index.html"
+    },
+    {
+      "id": 112,
+      "domain": "Modern Data Stack Integration",
+      "question": "What is Databricks Connect used for?",
+      "correct_answer": "Allows local development environments (IDEs) to execute Spark code remotely on Databricks clusters while maintaining local debugging capabilities.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/databricks-connect/index.html"
+    },
+    {
+      "id": 113,
+      "domain": "Modern Data Stack Integration",
+      "question": "How do you integrate Databricks with Apache Kafka?",
+      "correct_answer": "Use Structured Streaming with Kafka source/sink, configure connection properties, and handle serialization/deserialization for real-time data processing.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/kafka.html"
+    },
+    {
+      "id": 114,
+      "domain": "Modern Data Stack Integration",
+      "question": "What is the Databricks REST API used for?",
+      "correct_answer": "Programmatic access to create/manage clusters, jobs, workspaces, and Unity Catalog objects for automation and integration with external systems.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/api/index.html"
+    },
+    {
+      "id": 115,
+      "domain": "Modern Data Stack Integration",
+      "question": "How do you implement real-time analytics with Databricks?",
+      "correct_answer": "Use Structured Streaming with Delta tables, low-latency triggers, and streaming aggregations for near real-time dashboard updates and alerting.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/index.html"
+    },
+    {
+      "id": 116,
+      "domain": "Modern Data Stack Integration",
+      "question": "What is the difference between Databricks Runtime and Databricks Runtime for Machine Learning?",
+      "correct_answer": "ML Runtime includes pre-installed ML libraries (scikit-learn, TensorFlow, PyTorch), MLflow integration, and optimized GPU support for ML workloads.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/machine-learning/index.html"
+    },
+    {
+      "id": 117,
+      "domain": "Modern Data Stack Integration",
+      "question": "How do you handle event-driven architectures with Databricks?",
+      "correct_answer": "Use Auto Loader with file notifications, trigger jobs via webhooks/APIs, or integrate with event streaming platforms like Kafka or Azure Event Hubs.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/file-notification-mode.html"
+    },
+    {
+      "id": 118,
+      "domain": "Modern Data Stack Integration",
+      "question": "What is dbt integration with Databricks?",
+      "correct_answer": "dbt Core/Cloud can run SQL transformations on Databricks SQL warehouses, enabling analytics engineering workflows with version control and testing.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/partners/prep/dbt.html"
+    },
+    {
+      "id": 119,
+      "domain": "Modern Data Stack Integration",
+      "question": "How do you implement Change Data Capture (CDC) from external systems?",
+      "correct_answer": "Use Databricks connectors with CDC capabilities, DLT's APPLY CHANGES INTO, or streaming from change logs in message queues.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/cdc.html"
+    },
+    {
+      "id": 120,
+      "domain": "Modern Data Stack Integration",
+      "question": "What are the benefits of using serverless SQL warehouses?",
+      "correct_answer": "No cluster management overhead, instant startup, automatic scaling, and cost optimization through pay-per-query pricing model.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/sql-warehouses/index.html"
+    },
+    {
+      "id": 121,
+      "domain": "Security & Compliance",
+      "question": "What is cluster access mode and why is it important?",
+      "correct_answer": "Determines isolation level and security boundaries: No Isolation (deprecated), Shared, or Single User modes affecting data access permissions.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/access-mode.html"
+    },
+    {
+      "id": 122,
+      "domain": "Security & Compliance",
+      "question": "How do you implement row-level security in Unity Catalog?",
+      "correct_answer": "Use row filters with dynamic functions like current_user() or is_member() to restrict data access based on user identity or group membership.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/row-and-column-filters.html"
+    },
+    {
+      "id": 123,
+      "domain": "Security & Compliance",
+      "question": "What is the principle of least privilege in Unity Catalog?",
+      "correct_answer": "Grant minimal permissions necessary for users/applications to perform their functions, reducing security risk and unauthorized data access.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/manage-privileges/index.html"
+    },
+    {
+      "id": 124,
+      "domain": "Security & Compliance",
+      "question": "How do you encrypt data at rest and in transit in Databricks?",
+      "correct_answer": "Use customer-managed encryption keys for data at rest, TLS for data in transit, and configure encryption for Delta tables and notebooks.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/security/encryption/index.html"
+    },
+    {
+      "id": 125,
+      "domain": "Security & Compliance",
+      "question": "What is IP Access Lists used for in Databricks?",
+      "correct_answer": "Restrict workspace access to specific IP addresses or ranges, providing network-level security controls for compliance requirements.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/security/network/ip-access-list.html"
+    },
+    {
+      "id": 126,
+      "domain": "Security & Compliance",
+      "question": "How do you implement data masking in Unity Catalog?",
+      "correct_answer": "Use column masks with functions like hash(), mask(), or custom UDFs to obfuscate sensitive data based on user permissions.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/row-and-column-filters.html"
+    },
+    {
+      "id": 127,
+      "domain": "Security & Compliance",
+      "question": "What is the purpose of Private Link/VPC endpoints in Databricks?",
+      "correct_answer": "Enable private network connectivity between Databricks and cloud services, avoiding public internet exposure for enhanced security.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/security/network/private-link.html"
+    },
+    {
+      "id": 128,
+      "domain": "Security & Compliance",
+      "question": "How do you handle PII and sensitive data in Databricks?",
+      "correct_answer": "Implement column-level permissions, data masking, encryption, audit logging, and data classification tags through Unity Catalog governance features.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/index.html"
+    },
+    {
+      "id": 129,
+      "domain": "Security & Compliance",
+      "question": "How does SCIM provisioning handle group membership and role assignment in Databricks?",
+      "correct_answer": "SCIM automatically syncs group memberships from identity providers and can map groups to Databricks workspace roles, but Unity Catalog permissions require separate configuration.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/users-groups/scim/index.html"
+    },
+    {
+      "id": 130,
+      "domain": "Security & Compliance",
+      "question": "How do you implement data retention policies in Databricks?",
+      "correct_answer": "Use Delta table retention settings, automated VACUUM operations, Unity Catalog governance policies, and lifecycle management rules.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta/vacuum.html"
+    },
+    {
+      "id": 131,
+      "domain": "Cost Optimization",
+      "question": "What are the key strategies for optimizing Databricks costs?",
+      "correct_answer": "Use job clusters instead of all-purpose, enable auto-termination, leverage spot instances, optimize cluster sizing, and monitor usage with system tables.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/cloud-configurations/aws/cost-optimization.html"
+    },
+    {
+      "id": 132,
+      "domain": "Cost Optimization",
+      "question": "When should you use Spot instances vs On-Demand instances?",
+      "correct_answer": "Use Spot for fault-tolerant batch workloads with flexible timing; use On-Demand for interactive workloads and time-sensitive production jobs.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/spot-instances.html"
+    },
+    {
+      "id": 133,
+      "domain": "Cost Optimization",
+      "question": "How do you right-size Databricks clusters?",
+      "correct_answer": "Monitor CPU/memory utilization, match cluster size to workload requirements, use auto-scaling, and analyze system tables for usage patterns.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/cluster-size.html"
+    },
+    {
+      "id": 134,
+      "domain": "Cost Optimization",
+      "question": "What is the benefit of using serverless compute for cost optimization?",
+      "correct_answer": "Pay-per-query pricing eliminates idle cluster costs, automatic scaling prevents over-provisioning, and no infrastructure management reduces operational overhead.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/serverless.html"
+    },
+    {
+      "id": 135,
+      "domain": "Cost Optimization",
+      "question": "How do you monitor and track Databricks usage and costs?",
+      "correct_answer": "Use system tables (billing, compute, warehouse usage), account console usage dashboards, and integrate with cloud cost management tools.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/system-tables/billing.html"
+    },
+    {
+      "id": 136,
+      "domain": "Troubleshooting & Debugging",
+      "question": "How do you troubleshoot failed Databricks jobs?",
+      "correct_answer": "Check job run logs, driver/executor logs, cluster event logs, review error messages, and use Spark UI to identify bottlenecks or failures.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/jobs/troubleshooting.html"
+    },
+    {
+      "id": 137,
+      "domain": "Troubleshooting & Debugging",
+      "question": "What are common causes of OutOfMemory errors in Spark?",
+      "correct_answer": "Large broadcast variables, data skew, insufficient executor memory, inefficient joins, or accumulation of cached data exceeding cluster capacity.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-sql/performance-tuning.html"
+    },
+    {
+      "id": 138,
+      "domain": "Troubleshooting & Debugging",
+      "question": "How do you debug slow DLT pipelines?",
+      "correct_answer": "Use DLT observability UI, check data lineage, review expectations metrics, analyze cluster logs, and optimize upstream data sources.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/observability.html"
+    },
+    {
+      "id": 139,
+      "domain": "Troubleshooting & Debugging",
+      "question": "What tools are available for monitoring Spark application performance?",
+      "correct_answer": "Spark UI, Databricks SQL query history, system tables, cluster metrics, and integrated APM tools for detailed performance analysis.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/spark/latest/spark-ui.html"
+    },
+    {
+      "id": 140,
+      "domain": "Troubleshooting & Debugging",
+      "question": "How do you handle schema evolution conflicts in streaming?",
+      "correct_answer": "Use Auto Loader's schema evolution modes, implement schema validation, use rescued data columns, and handle incompatible changes gracefully.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/schema.html"
+    },
+    {
+      "id": 141,
+      "domain": "Best Practices",
+      "question": "What are the recommended naming conventions for Unity Catalog objects?",
+      "correct_answer": "Use descriptive, consistent names with environment prefixes (dev/staging/prod), avoid special characters, and follow organizational standards for catalogs/schemas/tables.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/best-practices.html"
+    },
+    {
+      "id": 142,
+      "domain": "Best Practices",
+      "question": "How should you organize Delta tables in a lakehouse architecture?",
+      "correct_answer": "Use medallion architecture (Bronze/Silver/Gold), partition by frequently filtered columns, implement proper data lifecycle management, and maintain table statistics.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/lakehouse/medallion.html"
+    },
+    {
+      "id": 143,
+      "domain": "Best Practices",
+      "question": "What are the best practices for notebook development in Databricks?",
+      "correct_answer": "Use version control integration, parameterize notebooks with widgets, implement error handling, document code, and separate development from production environments.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/notebooks/best-practices.html"
+    },
+    {
+      "id": 144,
+      "domain": "Best Practices",
+      "question": "How do you implement proper testing for data pipelines?",
+      "correct_answer": "Use unit tests for transformations, integration tests for end-to-end flows, data quality tests with expectations, and automated validation in CI/CD pipelines.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/ci-cd.html"
+    },
+    {
+      "id": 145,
+      "domain": "Best Practices",
+      "question": "What is the recommended approach for handling configuration in Databricks projects?",
+      "correct_answer": "Use Databricks Asset Bundles with environment-specific YAML configs, parameterize notebooks/jobs, and store secrets in secure scopes.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/settings.html"
+    },
+    {
+      "id": 146,
+      "domain": "Best Practices",
+      "question": "How do you implement proper error handling in data pipelines?",
+      "correct_answer": "Use try-catch blocks, implement dead letter queues for failed records, set up alerting, use DLT expectations, and design for graceful degradation.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/jobs/error-handling.html"
+    },
+    {
+      "id": 147,
+      "domain": "Best Practices",
+      "question": "What are the best practices for managing development workflows?",
+      "correct_answer": "Use Git integration, implement branching strategies, use Databricks Asset Bundles for deployment, and maintain separate dev/staging/prod environments.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/development.html"
+    },
+    {
+      "id": 148,
+      "domain": "Best Practices",
+      "question": "How do you ensure data pipeline reliability and observability?",
+      "correct_answer": "Implement comprehensive monitoring, use system tables for metrics, set up alerting, maintain data lineage, and implement proper logging and documentation.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/administration-guide/system-tables/index.html"
+    },
+    {
+      "id": 149,
+      "domain": "Best Practices",
+      "question": "What are the recommended practices for managing cluster configurations?",
+      "correct_answer": "Use cluster policies for standardization, implement auto-termination, right-size based on workload, use appropriate runtime versions, and document configurations.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/admin/clusters/policies.html"
+    },
+    {
+      "id": 150,
+      "domain": "Best Practices",
+      "question": "How do you implement effective data governance in a multi-team environment?",
+      "correct_answer": "Use Unity Catalog for centralized governance, implement RBAC, maintain data catalogs, enforce data quality standards, and provide self-service access with proper controls.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/index.html"
+    },
+    {
+      "id": 151,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "How do you create dependencies between multiple DLT pipelines?",
+      "correct_answer": "Use external tables or shared Unity Catalog tables as handoff points between pipelines, with downstream pipelines triggered by upstream completion or data availability.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/index.html"
+    },
+    {
+      "id": 152,
+      "domain": "Delta Live Tables (DLT)",
+      "question": "What is a multi-hop architecture in DLT and when should you use it?",
+      "correct_answer": "A pattern where data flows through multiple interconnected pipelines (Bronze→Silver→Gold), each handling specific transformation layers, used for complex processing requiring different SLAs or teams.",
+      "distractors": [
+        "Apache Airflow DAGs with custom operators for complex workflow orchestration and dependency management",
+        "Databricks Workflows with notebook tasks for interactive development and collaborative data engineering",
+        "Apache NiFi dataflows with processors for visual pipeline design and real-time data routing",
+        "dbt transformations with macros for SQL-based data modeling and incremental processing logic",
+        "Apache Beam pipelines with transforms for unified batch and streaming data processing across clouds",
+        "Prefect workflows with tasks for modern data engineering with automatic retry and monitoring capabilities"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/index.html"
+    },
+    {
+      "id": 153,
+      "domain": "Performance Optimization",
+      "question": "How do you optimize query concurrency in serverless SQL warehouses?",
+      "correct_answer": "Configure max cluster size, enable result caching, use query queuing, and optimize queries to reduce resource contention and improve concurrent user experience.",
+      "distractors": [
+        "Materialized views with automatic refresh policies for pre-computing expensive aggregations and joins",
+        "Columnar indexes with bloom filters for fast data skipping and efficient predicate evaluation",
+        "Data compression with dictionary encoding for reducing storage footprint and I/O operations",
+        "Query result caching with intelligent invalidation for serving repeated queries from memory",
+        "Parallel execution with work-stealing schedulers for optimal resource utilization across cores",
+        "Memory-mapped files with lazy loading for efficient access to large datasets without full materialization"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/sql-warehouses/index.html"
+    },
+    {
+      "id": 154,
+      "domain": "Cost Optimization",
+      "question": "What are the key cost optimization strategies for serverless SQL warehouses?",
+      "correct_answer": "Enable auto-stop, use query result caching, optimize query patterns, right-size warehouse for workload, and leverage spot pricing when available.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/compute/sql-warehouses/index.html"
+    },
+    {
+      "id": 155,
+      "domain": "Incremental Data Processing",
+      "question": "A DLT pipeline fails during deployment with the error 'Expectation constraint violation'. The pipeline configuration includes multiple expectations with FAIL UPDATE violation mode. How should you troubleshoot this issue?",
+      "correct_answer": "Check the DLT event log for specific constraint violations, review data quality at the source, temporarily change violation mode to WARN to identify problematic records, and implement data cleansing upstream or adjust expectation conditions.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/expectations.html"
+    },
+    {
+      "id": 156,
+      "domain": "Incremental Data Processing",
+      "question": "Which DLT configuration setting controls the maximum number of files processed in each microbatch for a streaming table?",
+      "correct_answer": "Use `maxFilesPerTrigger` option in the streaming table configuration. DLT uses standard Structured Streaming settings - default is 1000 files per microbatch. Also configure `maxBytesPerTrigger` for size-based limits.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/batch-size.html"
+    },
+    {
+      "id": 157,
+      "domain": "Incremental Data Processing",
+      "question": "In a DLT pipeline using CDC with APPLY CHANGES INTO, what happens when a record arrives with a NULL value in the sequence column?",
+      "correct_answer": "NULL sequence values are not supported in APPLY CHANGES INTO operations. The sequence column must contain non-null values that are unique among all updates to the same key to maintain proper CDC ordering.",
+      "distractors": [
+        "NULL sequence values are treated as the lowest priority and processed after all non-null records",
+        "The record is automatically assigned the current system timestamp as the sequence value",
+        "NULL sequence values trigger a watermark delay until the next batch with valid sequences arrives",
+        "The pipeline uses the record's arrival time in the streaming source as the default sequence",
+        "NULL sequences are handled using the previous valid sequence value plus an increment",
+        "The record is treated as a DELETE operation and removes the corresponding key from the target table"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/cdc.html"
+    },
+    {
+      "id": 158,
+      "domain": "Incremental Data Processing",
+      "question": "How do you configure Auto Loader to process only files created in the last 24 hours from cloud storage?",
+      "correct_answer": "Use Auto Loader with `modifiedAfter` option to filter files by modification time, or use `cloudFiles.includeExistingFiles=false` with custom timestamp logic in transformations. The `modifiedAfter` parameter accepts timestamp strings for time-based filtering.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/options.html"
+    },
+    {
+      "id": 159,
+      "domain": "Incremental Data Processing",
+      "question": "What is the correct approach to handle late-arriving data in a DLT streaming aggregation with a 1-hour window?",
+      "correct_answer": "Use `withWatermark()` with appropriate lateness threshold (e.g., 30 minutes) in the streaming table definition, configure window operations with RANGE BETWEEN clause, and implement append mode for outputs.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/structured-streaming/watermarking.html"
+    },
+    {
+      "id": 160,
+      "domain": "Incremental Data Processing",
+      "question": "When using DLT expectations, what's the difference between using a CONSTRAINT in SQL vs @dlt.expect in Python for data quality enforcement?",
+      "correct_answer": "Both achieve the same result - CONSTRAINT is SQL syntax for expectations, while @dlt.expect is Python decorator syntax. Both support WARN, DROP ROW, and FAIL UPDATE violation modes with identical functionality.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/delta-live-tables/expectations.html"
+    },
+    {
+      "id": 161,
+      "domain": "Data Governance",
+      "question": "In Unity Catalog, how do you implement dynamic row filtering based on the user's group membership?",
+      "correct_answer": "Create a row filter UDF using `is_account_group_member('group_name')` - can be used directly as the function body or within conditional logic. Note: for production performance, consider ABAC policies instead, as `is_account_group_member()` calls add per-row overhead.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/row-and-column-filters.html"
+    },
+    {
+      "id": 162,
+      "domain": "Data Governance",
+      "question": "What happens when you grant SELECT permission on a Unity Catalog catalog to a group, but deny it on a specific schema within that catalog?",
+      "correct_answer": "The DENY permission takes precedence. Users in the group will have SELECT access to other schemas in the catalog but will be denied access to the specific schema where DENY was applied.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/manage-privileges/privileges.html"
+    },
+    {
+      "id": 163,
+      "domain": "Data Governance",
+      "question": "How do you configure Unity Catalog to automatically apply column masks to all PII columns across multiple tables?",
+      "correct_answer": "Use column tags to identify PII columns, then create catalog-level column masks using `classification` tags. Apply masks with functions like `hash()` or custom UDFs that automatically apply to tagged columns.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-governance/unity-catalog/row-and-column-filters.html"
+    },
+    {
+      "id": 164,
+      "domain": "Data Governance",
+      "question": "In Unity Catalog, what's the correct sequence to set up cross-workspace data sharing using Delta Sharing?",
+      "correct_answer": "1. Create a Share using CREATE SHARE, 2. Add tables/views with ALTER SHARE ADD TABLE, 3. Create recipient with CREATE RECIPIENT, 4. Grant access with GRANT SELECT ON SHARE, 5. Provide recipient with connection details.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/data-sharing/create-share.html"
+    },
+    {
+      "id": 165,
+      "domain": "Production Pipelines",
+      "question": "In a Databricks Asset Bundle, how do you configure different cluster policies for dev and prod environments?",
+      "correct_answer": "Define cluster policies in the targets section using `policy_id` mapping, with different policy IDs for each environment target, or use variables to parameterize policy selection across environments.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/deployment-modes.html"
+    },
+    {
+      "id": 166,
+      "domain": "Production Pipelines",
+      "question": "What is the correct YAML structure to define a Databricks Asset Bundle job with multiple tasks having dependencies?",
+      "correct_answer": "Use `depends_on` array in task definition: tasks have `task_key`, `depends_on: [upstream_task_key]`, and each task specifies its compute and execution details within the jobs resource block.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/resources.html"
+    },
+    {
+      "id": 167,
+      "domain": "Production Pipelines",
+      "question": "How do you implement environment-specific variables in Databricks Asset Bundles that are resolved at deployment time?",
+      "correct_answer": "Define variables in the bundle variables section, reference them using ${var.variable_name} syntax, and override values in target-specific configurations or use --var flags during deployment.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/settings.html"
+    },
+    {
+      "id": 168,
+      "domain": "Production Pipelines",
+      "question": "When using `databricks bundle deploy --mode production`, what validation checks are automatically enforced?",
+      "correct_answer": "Production mode validates that run_as is set to service principal, prevents path overrides to personal directories, requires explicit permissions mapping, and disallows cluster overrides for security.",
+      "distractors": [
+        "A distributed computing framework optimized for batch processing with automatic resource management",
+        "A cloud-native data warehouse solution with columnar storage and serverless query execution",
+        "A real-time analytics platform with stream processing and machine learning integration capabilities",
+        "A data lake architecture with schema-on-read flexibility and multi-format data support",
+        "A managed ETL service with visual workflow design and automatic scaling based on workload",
+        "A federated query engine that provides unified access to multiple data sources without replication"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/bundles/deployment-modes.html"
+    },
+    {
+      "id": 169,
+      "domain": "Development & Ingestion",
+      "question": "Auto Loader fails with 'Schema inference failed' error when processing JSON files. What are the most likely causes and solutions?",
+      "correct_answer": "Enable `cloudFiles.schemaEvolutionMode` to 'addNewColumns', set `cloudFiles.inferColumnTypes` to true, use `cloudFiles.schemaLocation` for schema persistence, or provide explicit schema definition.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/schema.html"
+    },
+    {
+      "id": 170,
+      "domain": "Development & Ingestion",
+      "question": "How do you configure Auto Loader to handle files that arrive out of chronological order while maintaining exactly-once processing?",
+      "correct_answer": "Use `cloudFiles.maxFileAge` to set processing window, enable `cloudFiles.useNotifications` for faster detection, configure checkpointing, and use `cloudFiles.validateOptions` for consistency.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/options.html"
+    },
+    {
+      "id": 171,
+      "domain": "Development & Ingestion",
+      "question": "What's the difference between `cloudFiles.includeExistingFiles` set to true vs false in Auto Loader?",
+      "correct_answer": "True processes all existing files in the source location on first run plus new arrivals; false processes only files that arrive after the stream starts, ignoring pre-existing files.",
+      "distractors": [
+        "A batch processing framework that automatically partitions data based on file size and schema complexity",
+        "A managed Apache NiFi service for visual data pipeline design with drag-and-drop transformations",
+        "A streaming SQL engine that processes real-time data with windowing and watermarking capabilities",
+        "A distributed file system that automatically compresses and deduplicates incoming data files",
+        "A change data capture (CDC) tool that monitors database transaction logs for incremental updates",
+        "A data quality engine that validates and cleanses data during ingestion with configurable rules"
+      ],
+      "reference": "https://docs.databricks.com/en/ingestion/auto-loader/options.html"
+    },
+    {
+      "id": 172,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What are the key differences between Databricks Runtime and Databricks Runtime for Machine Learning in the context of data engineering workloads?",
+      "correct_answer": "ML Runtime includes pre-installed ML libraries (scikit-learn, TensorFlow, PyTorch), MLflow integration, optimized GPU drivers, and additional Python packages for ML workflows, while standard Runtime focuses on Spark and data processing.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/machine-learning/index.html"
+    },
+    {
+      "id": 173,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "How does Databricks Connect enable local development, and what are its limitations for production data engineering pipelines?",
+      "correct_answer": "Databricks Connect allows local IDE execution against remote clusters, supports interactive debugging, but has limitations with streaming queries, some Spark UI features, and is not recommended for production job execution.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/dev-tools/databricks-connect/index.html"
+    },
+    {
+      "id": 174,
+      "domain": "Databricks Data Intelligence Platform",
+      "question": "What is Lakehouse Federation and how does it benefit data engineering workflows in the Data Intelligence Platform?",
+      "correct_answer": "Lakehouse Federation enables querying external systems (PostgreSQL, MySQL, Snowflake) directly from Databricks without data movement, providing unified access to heterogeneous data sources through SQL interfaces.",
+      "distractors": [
+        "A cloud-native data warehouse optimized for OLAP workloads with columnar storage and vectorized execution",
+        "A distributed message streaming platform similar to Apache Kafka with built-in schema registry",
+        "A serverless analytics service that automatically scales based on query complexity and data volume",
+        "A managed Apache Airflow service for orchestrating complex data workflows across hybrid environments",
+        "A real-time feature store that serves low-latency ML features with automatic data freshness monitoring",
+        "A distributed SQL engine that federates queries across multiple data sources without data movement"
+      ],
+      "reference": "https://docs.databricks.com/en/query-federation/index.html"
+    }
+  ]
+}
